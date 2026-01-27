@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin - GK with Shakti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1><i class="fas fa-cog"></i> Admin Panel - GK with Shakti</h1>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="mainNav">
+        <a href="/"><i class="fas fa-home"></i> হোম</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="admin-section">
+      <div class="section-title">
+        <i class="fas fa-plus-circle"></i>
+        <h2>Recent প্রশ্ন যোগ</h2>
+      </div>
+      <div class="form-group">
+        <input id="rq" placeholder="প্রশ্ন লিখুন" class="form-input">
+      </div>
+      <div class="form-row">
+        <input id="ro1" placeholder="অপশন 1" class="form-input">
+        <input id="ro2" placeholder="অপশন 2" class="form-input">
+      </div>
+      <div class="form-row">
+        <input id="ro3" placeholder="অপশন 3" class="form-input">
+        <input id="ro4" placeholder="অপশন 4" class="form-input">
+      </div>
+      <div class="form-group">
+        <input id="ra" placeholder="সঠিক উত্তর" class="form-input">
+      </div>
+      <button id="addRecentBtn" class="btn btn-primary"><i class="fas fa-plus"></i> Add Recent Question</button>
+    </section>
+
+    <section class="admin-section">
+      <div class="section-title">
+        <i class="fas fa-calendar-week"></i>
+        <h2>Weekly প্রশ্ন যোগ (তারিখ + প্রশ্ন)</h2>
+      </div>
+      <div class="form-group">
+        <input id="wdate" type="date" class="form-input">
+      </div>
+      <div class="form-group">
+        <input id="wq" placeholder="প্রশ্ন" class="form-input">
+      </div>
+      <div class="form-row">
+        <input id="wo1" placeholder="অপশন1" class="form-input">
+        <input id="wo2" placeholder="অপশন2" class="form-input">
+      </div>
+      <div class="form-row">
+        <input id="wo3" placeholder="অপশন3" class="form-input">
+        <input id="wo4" placeholder="অপশন4" class="form-input">
+      </div>
+      <div class="form-group">
+        <input id="wa" placeholder="উত্তর" class="form-input">
+      </div>
+      <button id="addWeeklyBtn" class="btn btn-primary"><i class="fas fa-plus"></i> Add Weekly Question</button>
+    </section>
+
+    <section class="admin-section">
+      <div class="section-title">
+        <i class="fas fa-users"></i>
+        <h2>Users</h2>
+      </div>
+      <h2 id="visitorCount" style="color: purple; margin-top: 20px;">
+        Loading visitors...
+      </h2>
+      <button id="loadUsers" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Load Users</button>
+      <div id="usersList" class="users-list"></div>
+    </section>
+  </main>
+
+  <script src="../public/modal.js"></script>
+  <script src="../public/mobile-menu.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
+

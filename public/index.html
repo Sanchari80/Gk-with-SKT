@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GK with Shakti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1>GK with Shakti <span id="visitorCount" style="font-size: 0.6em; color: #888; font-weight: normal;"></span></h1>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="mainNav">
+        <a href="/">হোম</a> |
+        <a href="#gk">২০০ প্রশ্ন</a> |
+        <a href="#exam">সাপ্তাহিক পরীক্ষা</a> |
+        <a href="/account.html">অ্যাকাউন্ট</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="gk" class="section-card">
+      <div class="section-header">
+        <h2>সাম্প্রতিক ২০০টি GK প্রশ্ন</h2>
+        <div class="section-icon"><i class="fas fa-book"></i></div>
+      </div>
+      <div id="recentList" class="questions-list"></div>
+    </section>
+
+    <section id="exam" class="section-card">
+      <div class="section-header">
+        <h2>সাপ্তাহিক পরীক্ষা</h2>
+        <div class="section-icon"><i class="fas fa-clipboard-list"></i></div>
+      </div>
+      <div id="countdown" class="countdown-timer">পরবর্তী পরীক্ষা সময় দেখাবে</div>
+      <button id="startBtn" class="btn btn-primary btn-large"><i class="fas fa-play-circle"></i> পরীক্ষা শুরু করো</button>
+      <div id="examArea" class="hidden exam-container"></div>
+    </section>
+  </main>
+
+  <footer>© GK with Shakti</footer>
+  <script>
+    // Track visit on page load
+    fetch("/api/track-visit");
+    
+    // Load and display visitor stats
+    fetch("/api/visitor-stats")
+      .then(res => res.json())
+      .then(data => {
+        const visitorCountEl = document.getElementById("visitorCount");
+        if (visitorCountEl) {
+          visitorCountEl.textContent = `(Total: ${data.total}, Today: ${data.today})`;
+        }
+      })
+      .catch(err => console.error("Error loading visitor stats:", err));
+  </script>
+  <script src="modal.js"></script>
+  <script src="mobile-menu.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+

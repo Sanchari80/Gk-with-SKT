@@ -1,0 +1,26 @@
+# .htaccess file for cPanel Node.js Application
+# Replace PORT_NUMBER with the actual port assigned by cPanel Node.js Selector
+
+RewriteEngine On
+
+# Block direct access to sensitive files
+<FilesMatch "^(data\.json|\.env|\.git|package\.json|server\.js)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Block access to JSON files in root (optional - uncomment if needed)
+# <FilesMatch "\.json$">
+#     Order allow,deny
+#     Deny from all
+# </FilesMatch>
+
+# Proxy all requests to Node.js application
+RewriteRule ^$ http://127.0.0.1:PORT_NUMBER/ [P,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ http://127.0.0.1:PORT_NUMBER/$1 [P,L]
+
+# Enable CORS if needed (optional)
+# Header set Access-Control-Allow-Origin "*"
+
