@@ -21,14 +21,16 @@
       </button>
       <nav id="mainNav">
         <a href="/"><i class="fas fa-home"></i> হোম</a>
+        <a href="/game.html"><i class="fas fa-gamepad"></i> গেম আরেনা</a>
       </nav>
     </div>
   </header>
   <main>
+    <!-- ADD recent question -->
     <section class="admin-section">
       <div class="section-title">
         <i class="fas fa-plus-circle"></i>
-        <h2>Recent প্রশ্ন যোগ</h2>
+        <h2>Recent প্রশ্ন যোগ (যেকোনো ভাষা / topic)</h2>
       </div>
       <div class="form-group">
         <input id="rq" placeholder="প্রশ্ন লিখুন" class="form-input">
@@ -44,9 +46,27 @@
       <div class="form-group">
         <input id="ra" placeholder="সঠিক উত্তর" class="form-input">
       </div>
+      <div class="form-row">
+        <input id="rtopic" placeholder="Topic (যেমন: Science, খেলা) — ঐচ্ছিক" class="form-input">
+        <input id="rlang" placeholder="Language (যেমন: বাংলা, English) — ঐচ্ছিক" class="form-input">
+      </div>
       <button id="addRecentBtn" class="btn btn-primary"><i class="fas fa-plus"></i> Add Recent Question</button>
     </section>
 
+    <!-- MANAGE recent questions (CRUD) -->
+    <section class="admin-section">
+      <div class="section-title">
+        <i class="fas fa-list-check"></i>
+        <h2>Recent প্রশ্ন Manage (Edit / Delete)</h2>
+      </div>
+      <div class="form-group">
+        <input id="qSearch" placeholder="প্রশ্ন খুঁজুন..." class="form-input">
+      </div>
+      <button id="loadQuestionsBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> প্রশ্ন লোড করো</button>
+      <div id="questionsList" class="users-list"></div>
+    </section>
+
+    <!-- ADD weekly -->
     <section class="admin-section">
       <div class="section-title">
         <i class="fas fa-calendar-week"></i>
@@ -72,16 +92,47 @@
       <button id="addWeeklyBtn" class="btn btn-primary"><i class="fas fa-plus"></i> Add Weekly Question</button>
     </section>
 
+    <!-- MANAGE weekly (CRUD) -->
+    <section class="admin-section">
+      <div class="section-title">
+        <i class="fas fa-calendar-check"></i>
+        <h2>Weekly Exams Manage</h2>
+      </div>
+      <button id="loadWeeklyBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Weekly লোড করো</button>
+      <div id="weeklyList" class="users-list"></div>
+    </section>
+
+    <!-- USERS (CRUD) -->
     <section class="admin-section">
       <div class="section-title">
         <i class="fas fa-users"></i>
-        <h2>Users</h2>
+        <h2>Users Manage</h2>
       </div>
       <h2 id="visitorCount" style="color: purple; margin-top: 20px;">
         Loading visitors...
       </h2>
       <button id="loadUsers" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Load Users</button>
       <div id="usersList" class="users-list"></div>
+    </section>
+
+    <!-- GAMES (CRUD) -->
+    <section class="admin-section">
+      <div class="section-title">
+        <i class="fas fa-gamepad"></i>
+        <h2>Games Manage</h2>
+      </div>
+      <button id="loadGamesBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> সব গেম লোড করো</button>
+      <div id="gamesList" class="users-list"></div>
+    </section>
+
+    <!-- LEADERBOARD (CRUD) -->
+    <section class="admin-section">
+      <div class="section-title">
+        <i class="fas fa-trophy"></i>
+        <h2>Leaderboard Manage</h2>
+      </div>
+      <button id="loadLbBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Leaderboard লোড করো</button>
+      <div id="lbList" class="users-list"></div>
     </section>
   </main>
 
@@ -90,4 +141,3 @@
   <script src="admin.js"></script>
 </body>
 </html>
-
