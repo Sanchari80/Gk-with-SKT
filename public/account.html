@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>অ্যাকাউন্ট - GK with Shakti</title>
+  <title>Account - GK with SKT</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -11,79 +11,66 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <div class="header-content">
-      <h1>GK with Shakti</h1>
-      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <nav id="mainNav">
-        <a href="/">হোম</a> |
-        <a href="/game.html">🎮 গেম আরেনা</a> |
-        <a href="/account.html">অ্যাকাউন্ট</a>
-      </nav>
-    </div>
-  </header>
+  <script src="navbar.js"></script>
 
   <main class="account-main">
     <div class="account-container">
       <div class="account-card">
-        <h2>অ্যাকাউন্ট / লগইন</h2>
+        <h2>Account / Login</h2>
         
         <div id="authArea">
           <div class="auth-section">
-            <h3>নতুন অ্যাকাউন্ট তৈরি করুন</h3>
+            <h3>Create New Account</h3>
             <div class="form-group">
-              <input id="regUser" placeholder="ইউজারনেম" class="form-input">
+              <input id="regUser" placeholder="Username" class="form-input">
             </div>
             <div class="form-group">
-              <input id="regEmail" placeholder="ইমেইল (ঐচ্ছিক)" type="email" class="form-input">
+              <input id="regEmail" placeholder="Email (Optional)" type="email" class="form-input">
             </div>
             <div class="form-group">
-              <input id="regPass" placeholder="পাসওয়ার্ড" type="password" class="form-input">
+              <input id="regPass" placeholder="Password" type="password" class="form-input">
             </div>
-            <button id="regBtn" class="btn btn-primary"><i class="fas fa-user-plus"></i> রেজিস্টার করুন</button>
+            <button id="regBtn" class="btn btn-primary"><i class="fas fa-user-plus"></i> Register</button>
           </div>
 
           <div class="divider">
-            <span>অথবা</span>
+            <span>Or</span>
           </div>
 
           <div class="auth-section">
-            <h3>লগইন করুন</h3>
+            <h3>Login</h3>
             <div class="form-group">
-              <input id="loginUser" placeholder="ইউজারনেম" class="form-input">
+              <input id="loginUser" placeholder="Username" class="form-input">
             </div>
             <div class="form-group">
-              <input id="loginPass" placeholder="পাসওয়ার্ড" type="password" class="form-input">
+              <input id="loginPass" placeholder="Password" type="password" class="form-input">
             </div>
-            <button id="loginBtn" class="btn btn-primary"><i class="fas fa-sign-in-alt"></i> লগইন করুন</button>
+            <button id="loginBtn" class="btn btn-primary"><i class="fas fa-sign-in-alt"></i> Login</button>
           </div>
         </div>
 
         <div id="summary" class="hidden">
           <div class="summary-card">
             <div class="user-icon"><i class="fas fa-user-circle"></i></div>
-            <h3>অ্যাকাউন্ট সারাংশ</h3>
+            <h3>Account Summary</h3>
             <div class="user-info">
               <p class="user-name" id="userName"></p>
               <div class="stars-display">
                 <i class="fas fa-star star-icon"></i>
                 <span class="stars-count" id="userStars">0</span>
-                <span class="stars-label">স্টার</span>
+                <span class="stars-label">Stars</span>
               </div>
             </div>
-            <a href="/game.html" class="btn btn-primary" style="display:inline-block;text-decoration:none;margin-bottom:12px;"><i class="fas fa-gamepad"></i> গেম আরেনায় যাও</a>
-            <button id="logoutBtn" class="btn btn-secondary"><i class="fas fa-sign-out-alt"></i> লগআউট</button>
+            <a href="/profile.html" class="btn btn-primary" style="display:inline-block;text-decoration:none;margin-bottom:12px;"><i class="fas fa-id-card"></i> My Profile</a>
+            <a href="/game.html" class="btn btn-primary" style="display:inline-block;text-decoration:none;margin-bottom:12px;"><i class="fas fa-gamepad"></i> Go to Game Arena</a>
+            <button id="logoutBtn" class="btn btn-secondary"><i class="fas fa-sign-out-alt"></i> Logout</button>
           </div>
         </div>
       </div>
     </div>
   </main>
 
-  <footer>© GK with Shakti</footer>
+  <footer>© GK with SKT</footer>
   <script src="modal.js"></script>
   <script src="mobile-menu.js"></script>
   <script src="account.js"></script>

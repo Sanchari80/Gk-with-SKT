@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Admin - GK with Shakti</title>
+  <title>Admin - GK with SKT</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -13,56 +13,106 @@
 <body>
   <header>
     <div class="header-content">
-      <h1><i class="fas fa-cog"></i> Admin Panel - GK with Shakti</h1>
+      <h1><i class="fas fa-cog"></i> Admin Panel - GK with SKT</h1>
       <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
         <span></span>
         <span></span>
         <span></span>
       </button>
       <nav id="mainNav">
-        <a href="/"><i class="fas fa-home"></i> হোম</a>
-        <a href="/game.html"><i class="fas fa-gamepad"></i> গেম আরেনা</a>
+        <a href="/"><i class="fas fa-home"></i> Home</a>
+        <a href="/game.html"><i class="fas fa-gamepad"></i> Game Arena</a>
       </nav>
     </div>
   </header>
   <main>
-    <!-- ADD recent question -->
+    <!-- 🤖 AI QUESTION GENERATOR -->
+    <section class="admin-section" style="border: 1.5px solid rgba(167,139,250,0.55);">
+      <div class="section-title">
+        <i class="fas fa-robot"></i>
+        <h2>AI Question Generator (Gemini)</h2>
+      </div>
+      <p style="color: var(--text-dim); margin-bottom: 15px;">
+        Generate quiz questions automatically with AI — any topic, any language.
+        Generated questions are validated and saved directly into the question bank.
+      </p>
+      <div class="form-row">
+        <input id="aiTopic" placeholder="Topic (e.g. Science, Bangladesh, Football, History...)" class="form-input">
+        <input id="aiLang" placeholder="Language (e.g. English, Bangla, Hindi...)" class="form-input" value="English">
+      </div>
+      <div class="form-row">
+        <select id="aiCount" class="form-input">
+          <option value="5">5 questions</option>
+          <option value="10" selected>10 questions</option>
+          <option value="15">15 questions</option>
+          <option value="20">20 questions</option>
+          <option value="25">25 questions</option>
+        </select>
+        <select id="aiDifficulty" class="form-input">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </div>
+      <button id="aiGenerateBtn" class="btn btn-primary"><i class="fas fa-wand-magic-sparkles"></i> Generate with AI</button>
+      <div id="aiResult" class="users-list"></div>
+    </section>
+
+    <!-- 🔧 AI FIX / UPDATE EXISTING QUESTIONS -->
+    <section class="admin-section" style="border: 1.5px solid rgba(52,211,153,0.45);">
+      <div class="section-title">
+        <i class="fas fa-screwdriver-wrench"></i>
+        <h2>AI Fix / Update Existing Questions</h2>
+      </div>
+      <p style="color: var(--text-dim); margin-bottom: 15px;">
+        Rewrites the ENTIRE question bank with AI — translates every question, option and answer
+        into the target language, guarantees 4 valid options with an exactly-matching answer,
+        and updates the database in place (question IDs stay the same).
+      </p>
+      <div class="form-row">
+        <input id="fixLang" class="form-input" value="English" placeholder="Target language (e.g. English, Bangla)">
+        <button id="aiFixBtn" class="btn btn-primary"><i class="fas fa-screwdriver-wrench"></i> Fix All Questions with AI</button>
+      </div>
+      <div id="fixResult" class="users-list"></div>
+    </section>
+
+    <!-- ADD recent question (manual) -->
     <section class="admin-section">
       <div class="section-title">
         <i class="fas fa-plus-circle"></i>
-        <h2>Recent প্রশ্ন যোগ (যেকোনো ভাষা / topic)</h2>
+        <h2>Add Question Manually (any language / topic)</h2>
       </div>
       <div class="form-group">
-        <input id="rq" placeholder="প্রশ্ন লিখুন" class="form-input">
+        <input id="rq" placeholder="Write the question" class="form-input">
       </div>
       <div class="form-row">
-        <input id="ro1" placeholder="অপশন 1" class="form-input">
-        <input id="ro2" placeholder="অপশন 2" class="form-input">
+        <input id="ro1" placeholder="Option 1" class="form-input">
+        <input id="ro2" placeholder="Option 2" class="form-input">
       </div>
       <div class="form-row">
-        <input id="ro3" placeholder="অপশন 3" class="form-input">
-        <input id="ro4" placeholder="অপশন 4" class="form-input">
+        <input id="ro3" placeholder="Option 3" class="form-input">
+        <input id="ro4" placeholder="Option 4" class="form-input">
       </div>
       <div class="form-group">
-        <input id="ra" placeholder="সঠিক উত্তর" class="form-input">
+        <input id="ra" placeholder="Correct answer" class="form-input">
       </div>
       <div class="form-row">
-        <input id="rtopic" placeholder="Topic (যেমন: Science, খেলা) — ঐচ্ছিক" class="form-input">
-        <input id="rlang" placeholder="Language (যেমন: বাংলা, English) — ঐচ্ছিক" class="form-input">
+        <input id="rtopic" placeholder="Topic (optional)" class="form-input">
+        <input id="rlang" placeholder="Language (optional)" class="form-input">
       </div>
-      <button id="addRecentBtn" class="btn btn-primary"><i class="fas fa-plus"></i> Add Recent Question</button>
+      <button id="addRecentBtn" class="btn btn-primary"><i class="fas fa-plus"></i> Add Question</button>
     </section>
 
-    <!-- MANAGE recent questions (CRUD) -->
+    <!-- MANAGE questions (CRUD) -->
     <section class="admin-section">
       <div class="section-title">
         <i class="fas fa-list-check"></i>
-        <h2>Recent প্রশ্ন Manage (Edit / Delete)</h2>
+        <h2>Manage Questions (Edit / Delete)</h2>
       </div>
       <div class="form-group">
-        <input id="qSearch" placeholder="প্রশ্ন খুঁজুন..." class="form-input">
+        <input id="qSearch" placeholder="Search questions..." class="form-input">
       </div>
-      <button id="loadQuestionsBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> প্রশ্ন লোড করো</button>
+      <button id="loadQuestionsBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Load Questions</button>
       <div id="questionsList" class="users-list"></div>
     </section>
 
@@ -70,24 +120,24 @@
     <section class="admin-section">
       <div class="section-title">
         <i class="fas fa-calendar-week"></i>
-        <h2>Weekly প্রশ্ন যোগ (তারিখ + প্রশ্ন)</h2>
+        <h2>Add Weekly Question (date + question)</h2>
       </div>
       <div class="form-group">
         <input id="wdate" type="date" class="form-input">
       </div>
       <div class="form-group">
-        <input id="wq" placeholder="প্রশ্ন" class="form-input">
+        <input id="wq" placeholder="Question" class="form-input">
       </div>
       <div class="form-row">
-        <input id="wo1" placeholder="অপশন1" class="form-input">
-        <input id="wo2" placeholder="অপশন2" class="form-input">
+        <input id="wo1" placeholder="Option 1" class="form-input">
+        <input id="wo2" placeholder="Option 2" class="form-input">
       </div>
       <div class="form-row">
-        <input id="wo3" placeholder="অপশন3" class="form-input">
-        <input id="wo4" placeholder="অপশন4" class="form-input">
+        <input id="wo3" placeholder="Option 3" class="form-input">
+        <input id="wo4" placeholder="Option 4" class="form-input">
       </div>
       <div class="form-group">
-        <input id="wa" placeholder="উত্তর" class="form-input">
+        <input id="wa" placeholder="Answer" class="form-input">
       </div>
       <button id="addWeeklyBtn" class="btn btn-primary"><i class="fas fa-plus"></i> Add Weekly Question</button>
     </section>
@@ -96,9 +146,9 @@
     <section class="admin-section">
       <div class="section-title">
         <i class="fas fa-calendar-check"></i>
-        <h2>Weekly Exams Manage</h2>
+        <h2>Manage Weekly Exams</h2>
       </div>
-      <button id="loadWeeklyBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Weekly লোড করো</button>
+      <button id="loadWeeklyBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Load Weekly Exams</button>
       <div id="weeklyList" class="users-list"></div>
     </section>
 
@@ -106,9 +156,9 @@
     <section class="admin-section">
       <div class="section-title">
         <i class="fas fa-users"></i>
-        <h2>Users Manage</h2>
+        <h2>Manage Users</h2>
       </div>
-      <h2 id="visitorCount" style="color: purple; margin-top: 20px;">
+      <h2 id="visitorCount" style="margin-top: 20px;">
         Loading visitors...
       </h2>
       <button id="loadUsers" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Load Users</button>
@@ -119,9 +169,9 @@
     <section class="admin-section">
       <div class="section-title">
         <i class="fas fa-gamepad"></i>
-        <h2>Games Manage</h2>
+        <h2>Manage Games</h2>
       </div>
-      <button id="loadGamesBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> সব গেম লোড করো</button>
+      <button id="loadGamesBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Load All Games</button>
       <div id="gamesList" class="users-list"></div>
     </section>
 
@@ -129,9 +179,9 @@
     <section class="admin-section">
       <div class="section-title">
         <i class="fas fa-trophy"></i>
-        <h2>Leaderboard Manage</h2>
+        <h2>Manage Leaderboard</h2>
       </div>
-      <button id="loadLbBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Leaderboard লোড করো</button>
+      <button id="loadLbBtn" class="btn btn-secondary"><i class="fas fa-sync-alt"></i> Load Leaderboard</button>
       <div id="lbList" class="users-list"></div>
     </section>
   </main>

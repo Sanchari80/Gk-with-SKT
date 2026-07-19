@@ -1,0 +1,239 @@
+/* ===================================================
+   navbar.css — 💊 Capsule Navbar
+   Loaded automatically by navbar.js
+   =================================================== */
+
+/* capsule-shaped nav buttons */
+#mainNav a {
+  position: relative;
+  overflow: hidden;
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0.08) 28%, transparent 45%),
+    rgba(167, 139, 250, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow:
+    inset 0 2px 6px rgba(255, 255, 255, 0.35),
+    inset 0 -4px 8px rgba(80, 40, 160, 0.25),
+    0 6px 16px rgba(20, 10, 60, 0.35);
+  transition:
+    transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* hover: lift + glow (no wobble — capsules stay firm) */
+#mainNav a:hover {
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.12) 30%, transparent 48%),
+    rgba(167, 139, 250, 0.30);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow:
+    inset 0 2px 8px rgba(255, 255, 255, 0.45),
+    inset 0 -4px 10px rgba(80, 40, 160, 0.3),
+    0 12px 26px rgba(120, 80, 240, 0.45);
+}
+
+#mainNav a:active {
+  transform: translateY(0) scale(0.94);
+}
+
+/* the current page's capsule glows */
+#mainNav a.nav-active {
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.15) 30%, transparent 50%),
+    rgba(167, 139, 250, 0.45);
+  border-color: rgba(255, 255, 255, 0.55);
+  box-shadow:
+    inset 0 2px 8px rgba(255, 255, 255, 0.5),
+    0 0 22px rgba(167, 139, 250, 0.65);
+}
+
+/* 💦 splash ring on click */
+.nav-splash {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: splashRing 0.55s ease-out forwards;
+}
+
+@keyframes splashRing {
+  0%   { transform: scale(0.4); opacity: 1; }
+  100% { transform: scale(9);   opacity: 0; }
+}
+
+/* tiny droplets flying out of the splash */
+.nav-droplet {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.95), rgba(190, 170, 255, 0.7));
+  border-radius: 50%;
+  pointer-events: none;
+  animation: dropletFly 0.6s cubic-bezier(0.2, 0.8, 0.4, 1) forwards;
+}
+
+@keyframes dropletFly {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    /* each droplet gets its own direction from JS via --dx / --dy */
+    transform: translate(var(--dx, 20px), calc(var(--dy, -20px) + 18px)) scale(0.3);
+    opacity: 0;
+  }
+}
+
+/* ===================================================
+   🔍 Navbar live player search (capsule style)
+   =================================================== */
+.nav-search {
+  position: relative;
+  flex: 1;
+  max-width: 300px;
+  min-width: 170px;
+  margin: 0 15px;
+}
+
+.nav-search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.85rem;
+  pointer-events: none;
+}
+
+.nav-search-input {
+  width: 100%;
+  padding: 9px 16px 9px 38px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 999px;
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.35) 0%, rgba(255, 255, 255, 0.05) 30%, transparent 48%),
+    rgba(255, 255, 255, 0.1);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: #f4f2ff;
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 0.92rem;
+  outline: none;
+  box-shadow:
+    inset 0 2px 5px rgba(255, 255, 255, 0.25),
+    inset 0 -3px 6px rgba(80, 40, 160, 0.2);
+  transition: background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.nav-search-input::placeholder { color: rgba(244, 242, 255, 0.55); }
+
+.nav-search-input:focus {
+  border-color: rgba(167, 139, 250, 0.8);
+  background: rgba(255, 255, 255, 0.16);
+  box-shadow:
+    0 0 0 4px rgba(167, 139, 250, 0.25),
+    0 0 22px rgba(167, 139, 250, 0.4),
+    inset 0 2px 5px rgba(255, 255, 255, 0.25);
+}
+
+/* results dropdown */
+.nav-search-results {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  background: rgba(38, 30, 74, 0.92);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  z-index: 500;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.nav-search-results.hidden { display: none; }
+
+.nav-search-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 15px;
+  color: #f4f2ff;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.nav-search-item:last-child { border-bottom: none; }
+
+.nav-search-item:hover {
+  background: rgba(167, 139, 250, 0.25);
+}
+
+.nav-search-item i {
+  color: #a78bfa;
+  font-size: 1.1rem;
+  filter: drop-shadow(0 0 8px rgba(167, 139, 250, 0.5));
+}
+
+.nav-search-name {
+  flex: 1;
+  font-weight: 600;
+  font-size: 0.92rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nav-search-stars {
+  font-size: 0.8rem;
+  color: #fbbf24;
+  white-space: nowrap;
+}
+
+.nav-admin-badge {
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.85), rgba(245, 158, 11, 0.95));
+  color: #2a1c00;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  box-shadow: 0 0 10px rgba(251, 191, 36, 0.5);
+}
+
+.nav-search-empty {
+  padding: 14px 15px;
+  color: rgba(244, 242, 255, 0.6);
+  font-size: 0.9rem;
+  text-align: center;
+}
+.nav-search-empty i { margin-right: 6px; }
+
+/* mobile: capsules go full width; search takes its own row */
+@media (max-width: 768px) {
+  #mainNav a { border-radius: 999px; }
+  #mainNav a:hover { transform: none; }
+  .nav-search {
+    order: 3;
+    max-width: 100%;
+    width: 100%;
+    margin: 10px 0 0;
+  }
+  .header-content { flex-wrap: wrap; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #mainNav a, .nav-splash, .nav-droplet { animation: none !important; }
+}

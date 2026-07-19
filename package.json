@@ -1,12 +1,17 @@
 {
   "name": "gk-with-shakti",
-  "version": "1.1.0",
-  "description": "GK with Shakti - exam + 1v1 game arena + admin + star system",
+  "version": "2.0.0",
+  "description": "GK with SKT - exam + 1v1 game arena + admin + MongoDB",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "migrate": "node migrate.js"
   },
   "dependencies": {
-    "express": "^4.18.2"
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "mongoose": "^8.24.1"
   }
 }

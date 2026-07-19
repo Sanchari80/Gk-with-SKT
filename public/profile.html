@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profile - GK with SKT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* profile page styles (glass theme) */
+    .profile-wrap { max-width: 640px; margin: 0 auto; }
+    .profile-hero { text-align: center; padding-bottom: 10px; }
+    .profile-avatar {
+      font-size: 5.5rem;
+      color: var(--accent);
+      filter: drop-shadow(0 8px 26px rgba(167, 139, 250, 0.6));
+      margin-bottom: 12px;
+    }
+    .avatar-img {
+      width: 130px; height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(255, 255, 255, 0.45);
+      box-shadow: 0 8px 30px rgba(167, 139, 250, 0.55), inset 0 1px 0 rgba(255,255,255,0.3);
+    }
+    .change-pic-btn { margin-top: 10px; padding: 8px 18px !important; font-size: 0.88rem !important; }
+    .profile-name {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--text);
+      word-break: break-word;
+    }
+    .admin-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.85), rgba(245, 158, 11, 0.95));
+      color: #2a1c00;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      padding: 3px 16px;
+      border-radius: 999px;
+      margin-left: 8px;
+      vertical-align: middle;
+      box-shadow: 0 0 18px rgba(251, 191, 36, 0.65);
+    }
+    .profile-stars {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 16px 0;
+      padding: 12px 26px;
+      background: rgba(251, 191, 36, 0.12);
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      border-radius: 999px;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 1.15rem;
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      text-shadow: 0 0 16px rgba(251, 191, 36, 0.55);
+    }
+    .profile-fields { margin-top: 10px; }
+    .profile-field {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 10px;
+      color: var(--text);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+    }
+    .profile-field i {
+      color: var(--accent);
+      font-size: 1.2rem;
+      min-width: 24px;
+      text-align: center;
+      filter: drop-shadow(0 0 10px rgba(167, 139, 250, 0.5));
+    }
+    .profile-field a { color: #c4b5fd; word-break: break-all; }
+    .profile-field .field-empty { color: var(--text-dim); font-style: italic; }
+    .profile-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .edit-form { margin-top: 20px; }
+    .joined-note {
+      text-align: center;
+      color: var(--text-dim);
+      font-size: 0.85rem;
+      margin-top: 18px;
+    }
+    @media (max-width: 768px) {
+      .profile-avatar { font-size: 4.2rem; }
+      .profile-name { font-size: 1.4rem; }
+      .profile-actions .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <script src="navbar.js"></script>
+
+  <main>
+    <div class="profile-wrap">
+      <section class="section-card" id="profileCard">
+        <div class="search-note" id="loadingNote" style="text-align:center;color:var(--text-dim)">
+          <i class="fas fa-spinner fa-spin"></i> Loading profile...
+        </div>
+
+        <div id="profileContent" class="hidden">
+          <div class="profile-hero">
+            <div class="profile-avatar">
+              <img id="avatarImg" class="avatar-img hidden" alt="Profile picture">
+              <i id="avatarIcon" class="fas fa-user-circle"></i>
+            </div>
+            <div>
+              <input type="file" id="avatarFile" accept="image/*" class="hidden">
+              <button id="changePicBtn" class="btn btn-secondary change-pic-btn hidden"><i class="fas fa-camera"></i> Change Photo</button>
+            </div>
+            <div class="profile-name"><span id="pName"></span><span id="pBadge"></span></div>
+            <div class="profile-stars"><i class="fas fa-star"></i> <span id="pStars">0</span> stars</div>
+          </div>
+
+          <div class="profile-fields">
+            <div class="profile-field">
+              <i class="fas fa-location-dot"></i>
+              <span id="pLocation"></span>
+            </div>
+            <div class="profile-field">
+              <i class="fas fa-graduation-cap"></i>
+              <span id="pInstitute"></span>
+            </div>
+            <div class="profile-field">
+              <i class="fab fa-github"></i>
+              <span id="pGithub"></span>
+            </div>
+            <div class="profile-field">
+              <i class="fab fa-linkedin"></i>
+              <span id="pLinkedin"></span>
+            </div>
+          </div>
+
+          <div class="profile-actions">
+            <button id="challengeBtn" class="btn btn-secondary hidden"><i class="fas fa-gamepad"></i> Challenge This Player</button>
+            <button id="editBtn" class="btn btn-primary hidden"><i class="fas fa-pen"></i> Edit My Profile</button>
+            <a href="/search.html" class="btn btn-secondary" style="text-decoration:none"><i class="fas fa-magnifying-glass"></i> Back to Search</a>
+          </div>
+
+          <!-- own-profile edit form (hidden unless it's your profile) -->
+          <div id="editForm" class="edit-form hidden">
+            <div class="form-group">
+              <input id="eLocation" class="form-input" placeholder="Location (e.g. Dhaka, Bangladesh)">
+            </div>
+            <div class="form-group">
+              <input id="eInstitute" class="form-input" placeholder="Educational institute">
+            </div>
+            <div class="form-group">
+              <input id="eGithub" class="form-input" placeholder="GitHub link (https://github.com/...)">
+            </div>
+            <div class="form-group">
+              <input id="eLinkedin" class="form-input" placeholder="LinkedIn link (https://linkedin.com/in/...)">
+            </div>
+            <button id="saveProfileBtn" class="btn btn-primary btn-large"><i class="fas fa-save"></i> Save Profile</button>
+          </div>
+
+          <div class="joined-note" id="pJoined"></div>
+        </div>
+
+        <div id="notFound" class="search-note hidden" style="text-align:center">
+          <i class="fas fa-user-slash"></i> This player was not found.
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>© GK with SKT</footer>
+  <script src="modal.js"></script>
+  <script src="mobile-menu.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      const $ = id => document.getElementById(id);
+      function esc(s) {
+        return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      }
+      function isSafeUrl(u) {
+        return /^https?:\/\//i.test(u);
+      }
+
+      // downscale + square-crop any photo to 256x256 JPEG (~20-50KB) before upload
+      function resizeToDataUrl(file, cb) {
+        const img = new Image();
+        const url = URL.createObjectURL(file);
+        img.onload = () => {
+          const size = 256;
+          const canvas = document.createElement('canvas');
+          canvas.width = size; canvas.height = size;
+          const ctx = canvas.getContext('2d');
+          const min = Math.min(img.width, img.height);
+          const sx = (img.width - min) / 2, sy = (img.height - min) / 2;
+          ctx.drawImage(img, sx, sy, min, min, 0, 0, size, size);
+          URL.revokeObjectURL(url);
+          cb(canvas.toDataURL('image/jpeg', 0.82));
+        };
+        img.onerror = () => { URL.revokeObjectURL(url); alert('Could not read that image'); };
+        img.src = url;
+      }
+
+      let me = null;
+      try { me = JSON.parse(localStorage.getItem('currentUser') || 'null'); } catch (e) {}
+
+      // ?user=NAME — if missing, show my own profile
+      const params = new URLSearchParams(window.location.search);
+      const target = params.get('user') || (me && me.username);
+
+      if (!target) {
+        $('loadingNote').innerHTML = 'No profile selected. <a href="/search.html" style="color:#c4b5fd">Search for a player</a> or <a href="/account.html" style="color:#c4b5fd">log in</a> to see your own profile.';
+        return;
+      }
+
+      let profile = null;
+
+      fetch('/api/profile/' + encodeURIComponent(target))
+        .then(r => r.json())
+        .then(d => {
+          $('loadingNote').classList.add('hidden');
+          if (!d.success) {
+            $('notFound').classList.remove('hidden');
+            return;
+          }
+          profile = d.profile;
+          render();
+        })
+        .catch(() => {
+          $('loadingNote').innerHTML = '<i class="fas fa-triangle-exclamation"></i> Failed to load profile.';
+        });
+
+      function render() {
+        $('profileContent').classList.remove('hidden');
+        const isAdmin = profile.role === 'admin';
+        const isMe = me && me.username === profile.username;
+
+        $('avatarIcon').className = 'fas ' + (isAdmin ? 'fa-user-shield' : 'fa-user-circle');
+        if (profile.avatar) {
+          $('avatarImg').src = profile.avatar;
+          $('avatarImg').classList.remove('hidden');
+          $('avatarIcon').classList.add('hidden');
+        } else {
+          $('avatarImg').classList.add('hidden');
+          $('avatarIcon').classList.remove('hidden');
+        }
+        $('pName').innerText = profile.username;
+        $('pBadge').innerHTML = isAdmin ? '<span class="admin-badge">ADMIN</span>' : '';
+        $('pStars').innerText = profile.stars;
+
+        $('pLocation').innerHTML = profile.location
+          ? esc(profile.location)
+          : '<span class="field-empty">Location not added yet</span>';
+        $('pInstitute').innerHTML = profile.institute
+          ? esc(profile.institute)
+          : '<span class="field-empty">Institute not added yet</span>';
+        $('pGithub').innerHTML = (profile.github && isSafeUrl(profile.github))
+          ? `<a href="${esc(profile.github)}" target="_blank" rel="noopener noreferrer">${esc(profile.github)}</a>`
+          : '<span class="field-empty">GitHub not added yet</span>';
+        $('pLinkedin').innerHTML = (profile.linkedin && isSafeUrl(profile.linkedin))
+          ? `<a href="${esc(profile.linkedin)}" target="_blank" rel="noopener noreferrer">${esc(profile.linkedin)}</a>`
+          : '<span class="field-empty">LinkedIn not added yet</span>';
+
+        if (profile.joined) {
+          $('pJoined').innerText = 'Playing since ' + new Date(profile.joined).toLocaleDateString();
+        }
+
+        // Challenge button: only for other players, and you must be logged in to use it
+        if (!isMe) {
+          $('challengeBtn').classList.remove('hidden');
+          $('challengeBtn').onclick = () => {
+            if (!me) {
+              alert('You must log in first to challenge a player!');
+              setTimeout(() => { window.location.href = '/account.html'; }, 800);
+              return;
+            }
+            window.location.href = '/game.html?opponent=' + encodeURIComponent(profile.username);
+          };
+        }
+
+        // Edit: only on my own profile
+        if (isMe) {
+          // 📷 profile picture upload / change
+          $('changePicBtn').classList.remove('hidden');
+          $('changePicBtn').onclick = () => $('avatarFile').click();
+          $('avatarFile').onchange = () => {
+            const file = $('avatarFile').files[0];
+            if (!file) return;
+            if (!file.type.startsWith('image/')) return alert('Please choose an image file');
+            resizeToDataUrl(file, dataUrl => {
+              $('changePicBtn').disabled = true;
+              $('changePicBtn').innerHTML = '<i class="fas fa-spinner fa-spin"></i> Uploading...';
+              fetch('/api/profile/avatar', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ username: me.username, avatar: dataUrl })
+              }).then(r => r.json()).then(d => {
+                $('changePicBtn').disabled = false;
+                $('changePicBtn').innerHTML = '<i class="fas fa-camera"></i> Change Photo';
+                if (!d.success) return alert(d.message || 'Upload failed');
+                profile.avatar = dataUrl;
+                render();
+                alert('Profile picture updated!', 'success');
+              }).catch(() => {
+                $('changePicBtn').disabled = false;
+                $('changePicBtn').innerHTML = '<i class="fas fa-camera"></i> Change Photo';
+                alert('Network error — please try again');
+              });
+            });
+          };
+
+          $('editBtn').classList.remove('hidden');
+          $('editBtn').onclick = () => {
+            $('editForm').classList.toggle('hidden');
+            $('eLocation').value = profile.location || '';
+            $('eInstitute').value = profile.institute || '';
+            $('eGithub').value = profile.github || '';
+            $('eLinkedin').value = profile.linkedin || '';
+          };
+
+          $('saveProfileBtn').onclick = () => {
+            const github = $('eGithub').value.trim();
+            const linkedin = $('eLinkedin').value.trim();
+            if (github && !isSafeUrl(github)) return alert('GitHub link must start with https://');
+            if (linkedin && !isSafeUrl(linkedin)) return alert('LinkedIn link must start with https://');
+            fetch('/api/profile/update', {
+              method: 'POST', headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                username: me.username,
+                location: $('eLocation').value,
+                institute: $('eInstitute').value,
+                github, linkedin
+              })
+            }).then(r => r.json()).then(d => {
+              if (d.success) {
+                alert('Profile saved!', 'success');
+                profile.location = $('eLocation').value.trim();
+                profile.institute = $('eInstitute').value.trim();
+                profile.github = github;
+                profile.linkedin = linkedin;
+                $('editForm').classList.add('hidden');
+                render();
+              } else alert(d.message || 'Save failed');
+            });
+          };
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

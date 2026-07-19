@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Global Leaderboard - GK with SKT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .glb-search-wrap { position: relative; margin-bottom: 18px; }
+    .glb-search-wrap i.fa-magnifying-glass {
+      position: absolute; left: 18px; top: 50%; transform: translateY(-50%);
+      color: var(--accent); filter: drop-shadow(0 0 10px rgba(167,139,250,0.6));
+    }
+    .glb-search { padding-left: 48px !important; }
+    .glb-row {
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
+      border-left: 3px solid #fbbf24; border-radius: 14px;
+      padding: 13px 16px; margin-bottom: 10px; color: var(--text);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    }
+    .glb-row small { display: block; color: var(--text-dim); margin-top: 3px; }
+    .glb-row a { color: #c4b5fd; text-decoration: none; font-weight: 700; }
+    .glb-row a:hover { text-decoration: underline; }
+    .glb-loc {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: rgba(96,165,250,0.15); border: 1px solid rgba(96,165,250,0.4);
+      color: #bfdbfe; font-size: 0.78rem; padding: 2px 10px; border-radius: 999px; margin-left: 6px;
+    }
+    .wk-row {
+      display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 14px; padding: 12px 16px; margin-bottom: 8px; color: var(--text);
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    }
+    .wk-row.top { background: rgba(251,191,36,0.14); border-color: rgba(251,191,36,0.5); box-shadow: 0 0 22px rgba(251,191,36,0.3); }
+    .wk-rank { font-size: 1.15rem; min-width: 34px; }
+    .wk-name { font-weight: 700; min-width: 90px; }
+    .wk-name a { color: var(--text); text-decoration: none; }
+    .wk-name a:hover { color: #c4b5fd; }
+    .wk-stat { color: var(--text-dim); font-size: 0.88rem; white-space: nowrap; }
+    .wk-stat i { color: var(--accent); margin-right: 3px; }
+    .wk-stars { color: #fbbf24; text-shadow: 0 0 12px rgba(251,191,36,0.5); }
+    .empty-note {
+      padding: 15px; background: rgba(255,255,255,0.06);
+      border: 1px dashed rgba(255,255,255,0.25); border-radius: 14px;
+      color: var(--text-dim); text-align: center;
+    }
+    .form-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px; }
+    @media (max-width: 768px) { .form-row2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <script src="navbar.js"></script>
+
+  <main>
+    <!-- ===== SECTION 1: GLOBAL GAME CHAMPIONS ===== -->
+    <section class="section-card">
+      <div class="section-header">
+        <h2><i class="fas fa-earth-asia"></i> Global Game Champions</h2>
+        <div class="section-icon"><i class="fas fa-trophy" style="color:#fbbf24"></i></div>
+      </div>
+      <p style="color:var(--text-dim);margin-bottom:15px">
+        Every 1-vs-1 game won around the world. Search any <strong>player name, city or country</strong>
+        to see who's winning where — locations come from player profiles.
+      </p>
+      <div class="glb-search-wrap">
+        <i class="fas fa-magnifying-glass"></i>
+        <input id="gameSearch" class="form-input glb-search" placeholder="Search name, city or country... (e.g. Dhaka, Bangladesh, shakti)" autocomplete="off">
+      </div>
+      <div id="gamesList"></div>
+    </section>
+
+    <!-- ===== SECTION 2: GLOBAL WEEKLY EXAM RESULTS ===== -->
+    <section class="section-card">
+      <div class="section-header">
+        <h2><i class="fas fa-clipboard-list"></i> Global Weekly Exam Results</h2>
+        <div class="section-icon"><i class="fas fa-ranking-star"></i></div>
+      </div>
+      <p style="color:var(--text-dim);margin-bottom:15px">
+        Who scored what, in which week — with the stars they earned that week and their total profile stars.
+      </p>
+      <div class="form-row2">
+        <select id="weekFilter" class="form-input">
+          <option value="">All weeks</option>
+        </select>
+        <div class="glb-search-wrap" style="margin-bottom:0">
+          <i class="fas fa-magnifying-glass"></i>
+          <input id="weeklySearch" class="form-input glb-search" placeholder="Search name, location or topic..." autocomplete="off">
+        </div>
+      </div>
+      <div id="weeklyList"></div>
+    </section>
+  </main>
+
+  <footer>© GK with SKT</footer>
+  <script src="modal.js"></script>
+  <script src="mobile-menu.js"></script>
+  <script src="leaderboard.js"></script>
+</body>
+</html>

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>গেম আরেনা - GK with Shakti</title>
+  <title>Game Arena - GK with SKT</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -14,16 +14,16 @@
 <body>
   <header>
     <div class="header-content">
-      <h1>GK with Shakti</h1>
+      <h1>GK with SKT</h1>
       <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
         <span></span>
         <span></span>
         <span></span>
       </button>
       <nav id="mainNav">
-        <a href="/">হোম</a> |
-        <a href="/game.html">গেম আরেনা</a> |
-        <a href="/account.html">অ্যাকাউন্ট</a>
+        <a href="/">Home</a> |
+        <a href="/game.html">🎮 Game Arena</a> |
+        <a href="/account.html">Account</a>
       </nav>
     </div>
   </header>
@@ -32,10 +32,10 @@
     <!-- Login required notice -->
     <section id="loginNotice" class="section-card hidden">
       <div class="section-header">
-        <h2><i class="fas fa-lock"></i> লগইন প্রয়োজন</h2>
+        <h2><i class="fas fa-lock"></i> Login Required</h2>
       </div>
-      <p>গেম খেলতে হলে আগে লগইন করতে হবে।</p>
-      <a href="/account.html" class="btn btn-primary btn-large" style="display:inline-block;text-align:center;text-decoration:none;margin-top:15px;">লগইন / রেজিস্টার করুন</a>
+      <p>You must create an account and log in to play games. Only registered users can challenge each other.</p>
+      <a href="/account.html" class="btn btn-primary btn-large" style="display:inline-block;text-align:center;text-decoration:none;margin-top:15px;">Login / Register</a>
     </section>
 
     <div id="gameArenaWrap" class="hidden">
@@ -43,10 +43,10 @@
       <!-- Create challenge -->
       <section class="section-card">
         <div class="section-header">
-          <h2>নতুন চ্যালেঞ্জ পাঠাও</h2>
+          <h2>Send a New Challenge</h2>
           <div class="section-icon"><i class="fas fa-gamepad"></i></div>
         </div>
-        <p class="hint-text">তুমি opponent-এর জন্য প্রশ্ন সেট বানাবে — bank থেকে random অথবা নিজের প্রশ্ন (যেকোনো ভাষা, যেকোনো topic)। Opponent accept করার সময় তোমার জন্য প্রশ্ন সেট দিবে।</p>
+        <p class="hint-text">You build the question set your opponent will play — random from the bank, your own questions, or <strong>AI-generated</strong>. You can see each question's answer in your list before sending; your opponent receives <strong>questions only</strong>. Every question has a fixed <strong>15-second</strong> timer, and once a game starts it auto-finishes after <strong>questions × 15s</strong> — the result is generated automatically even if someone doesn't play.</p>
 
         <div class="form-row">
           <div class="form-group">
@@ -54,66 +54,88 @@
             <select id="opponentSelect" class="form-input"></select>
           </div>
           <div class="form-group">
-            <label class="field-label">প্রশ্ন সংখ্যা</label>
+            <label class="field-label">Number of questions</label>
             <select id="qCount" class="form-input">
-              <option value="5">৫টি</option>
-              <option value="10" selected>১০টি</option>
-              <option value="25">২৫টি</option>
-              <option value="50">৫০টি</option>
-              <option value="100">১০০টি</option>
+              <option value="5">5</option>
+              <option value="10" selected>10</option>
+              <option value="25">25</option>
+              <option value="50">50</option>
+              <option value="100">100</option>
             </select>
           </div>
         </div>
         <div class="form-row">
           <div class="form-group">
-            <label class="field-label">প্রতি প্রশ্নের সময়</label>
-            <select id="qTime" class="form-input">
-              <option value="10">১০ সেকেন্ড</option>
-              <option value="15" selected>১৫ সেকেন্ড</option>
-              <option value="20">২০ সেকেন্ড</option>
-              <option value="30">৩০ সেকেন্ড</option>
-            </select>
+            <label class="field-label">Time per question</label>
+            <div class="form-input" style="display:flex;align-items:center;gap:8px;cursor:default">
+              <i class="fas fa-stopwatch" style="color:var(--accent)"></i> 15 seconds (auto)
+            </div>
           </div>
           <div class="form-group">
-            <label class="field-label">প্রশ্নের উৎস</label>
+            <label class="field-label">Question source</label>
             <select id="qSource" class="form-input">
-              <option value="bank" selected>Bank থেকে random</option>
-              <option value="custom">নিজের প্রশ্ন + বাকিটা random</option>
+              <option value="bank" selected>Random from question bank</option>
+              <option value="custom">My own / AI questions (+ rest random)</option>
             </select>
           </div>
         </div>
 
-        <!-- Custom question builder (any language / topic) -->
+        <!-- Custom + AI question builder (any language / topic) -->
         <div id="customBuilder" class="custom-builder hidden">
-          <h3><i class="fas fa-globe"></i> নিজের প্রশ্ন যোগ করো (যেকোনো ভাষা / topic)</h3>
-          <div class="form-group"><input id="cq" class="form-input" placeholder="প্রশ্ন / Question / प्रश्न / سؤال ..."></div>
+
+          <!-- 🤖 AI generate box -->
+          <div class="ai-box">
+            <h3><i class="fas fa-robot"></i> Generate questions with AI</h3>
+            <div class="form-row">
+              <input id="aiTopic" class="form-input" placeholder="Topic (e.g. Football, Science, History...)">
+              <input id="aiLang" class="form-input" placeholder="Language (e.g. English, Bangla...)" value="English">
+            </div>
+            <div class="form-row">
+              <div class="form-input" style="display:flex;align-items:center;gap:8px;cursor:default">
+                <i class="fas fa-list-ol" style="color:var(--accent)"></i>
+                <span id="aiCountNote">Matches your game size automatically</span>
+              </div>
+              <select id="aiDifficulty" class="form-input">
+                <option value="easy">Easy</option>
+                <option value="medium" selected>Medium</option>
+                <option value="hard">Hard</option>
+              </select>
+            </div>
+            <button id="aiGenBtn" class="btn btn-primary"><i class="fas fa-wand-magic-sparkles"></i> Generate with AI</button>
+          </div>
+
+          <!-- ✍️ manual add box -->
+          <h3 style="margin-top:20px"><i class="fas fa-pen"></i> Or write your own question</h3>
+          <div class="form-group"><input id="cq" class="form-input" placeholder="Question (any language)"></div>
           <div class="form-row">
-            <input id="co1" class="form-input" placeholder="অপশন 1">
-            <input id="co2" class="form-input" placeholder="অপশন 2">
+            <input id="co1" class="form-input" placeholder="Option 1">
+            <input id="co2" class="form-input" placeholder="Option 2">
           </div>
           <div class="form-row">
-            <input id="co3" class="form-input" placeholder="অপশন 3 (ঐচ্ছিক)">
-            <input id="co4" class="form-input" placeholder="অপশন 4 (ঐচ্ছিক)">
+            <input id="co3" class="form-input" placeholder="Option 3 (optional)">
+            <input id="co4" class="form-input" placeholder="Option 4 (optional)">
           </div>
           <div class="form-row">
-            <input id="ca" class="form-input" placeholder="সঠিক উত্তর">
-            <input id="ctopic" class="form-input" placeholder="Topic (যেমন: Science, খেলা...)">
+            <input id="ca" class="form-input" placeholder="Correct answer">
+            <input id="ctopic" class="form-input" placeholder="Topic (optional)">
           </div>
-          <div class="form-group"><input id="clang" class="form-input" placeholder="Language (যেমন: বাংলা, English, हिन्दी...)"></div>
-          <button id="addCustomQBtn" class="btn btn-secondary"><i class="fas fa-plus"></i> লিস্টে যোগ করো</button>
+          <div class="form-group"><input id="clang" class="form-input" placeholder="Language (optional)"></div>
+          <button id="addCustomQBtn" class="btn btn-secondary"><i class="fas fa-plus"></i> Add to list</button>
+
+          <!-- shared question list (manual + AI results land here) -->
           <div id="customQList" class="custom-q-list"></div>
         </div>
 
-        <button id="sendChallengeBtn" class="btn btn-primary btn-large"><i class="fas fa-paper-plane"></i> চ্যালেঞ্জ পাঠাও</button>
+        <button id="sendChallengeBtn" class="btn btn-primary btn-large"><i class="fas fa-paper-plane"></i> Send Challenge</button>
       </section>
 
       <!-- My games -->
       <section class="section-card">
         <div class="section-header">
-          <h2>আমার গেমস</h2>
+          <h2>My Games</h2>
           <div class="section-icon"><i class="fas fa-chess"></i></div>
         </div>
-        <button id="refreshGamesBtn" class="btn btn-secondary btn-small"><i class="fas fa-sync-alt"></i> রিফ্রেশ</button>
+        <button id="refreshGamesBtn" class="btn btn-secondary btn-small"><i class="fas fa-sync-alt"></i> Refresh</button>
         <div id="myGamesList" class="games-list"></div>
       </section>
 
@@ -121,7 +143,7 @@
       <section id="playSection" class="section-card play-section hidden">
         <div class="play-topbar">
           <span id="playProgress" class="play-progress"></span>
-          <span id="playScore" class="play-score"><i class="fas fa-bolt"></i> 0 পয়েন্ট</span>
+          <span id="playScore" class="play-score"><i class="fas fa-bolt"></i> 0 points</span>
         </div>
         <div class="timer-bar-wrap"><div id="timerBar" class="timer-bar"></div></div>
         <div id="timerText" class="timer-text"></div>
@@ -133,19 +155,19 @@
       <!-- Leaderboard -->
       <section class="section-card">
         <div class="section-header">
-          <h2><i class="fas fa-trophy" style="color:#ffd700"></i> লিডারবোর্ড</h2>
+          <h2><i class="fas fa-trophy" style="color:#fbbf24"></i> Leaderboard</h2>
           <div class="section-icon"><i class="fas fa-ranking-star"></i></div>
         </div>
-        <h3 class="lb-subtitle">চ্যাম্পিয়নস</h3>
+        <h3 class="lb-subtitle">Champions</h3>
         <div id="championsList" class="lb-champions"></div>
-        <h3 class="lb-subtitle">সাম্প্রতিক গেমস</h3>
+        <h3 class="lb-subtitle">Recent Games</h3>
         <div id="recentGamesList" class="lb-recent"></div>
       </section>
 
     </div>
   </main>
 
-  <footer>© GK with Shakti</footer>
+  <footer>© GK with SKT</footer>
   <script src="modal.js"></script>
   <script src="mobile-menu.js"></script>
   <script src="game.js"></script>

@@ -18,13 +18,13 @@ document.getElementById('regBtn').addEventListener('click', ()=>{
   const username = document.getElementById('regUser').value.trim();
   const email = document.getElementById('regEmail').value.trim();
   const password = document.getElementById('regPass').value;
-  if(!username || !password) return alert('ইউজারনেম এবং পাসওয়ার্ড প্রয়োজন');
+  if(!username || !password) return alert('Username and password are required');
   fetch('/api/user/register', {
     method:'POST', headers:{'Content-Type':'application/json'},
     body: JSON.stringify({ username, email, password })
   }).then(r=>r.json()).then(d=>{
     if(d.success) {
-      alert('রেজিস্টার সফল হয়েছে। এখন লগইন করুন।');
+      alert('Registration successful. Please login.');
       document.getElementById('regUser').value = '';
       document.getElementById('regEmail').value = '';
       document.getElementById('regPass').value = '';
@@ -38,7 +38,7 @@ document.getElementById('regBtn').addEventListener('click', ()=>{
 document.getElementById('loginBtn').addEventListener('click', ()=>{
   const username = document.getElementById('loginUser').value.trim();
   const password = document.getElementById('loginPass').value;
-  if(!username || !password) return alert('ইউজারনেম এবং পাসওয়ার্ড দিন');
+  if(!username || !password) return alert('Username and password are required');
   fetch('/api/user/login', {
     method:'POST', headers:{'Content-Type':'application/json'},
     body: JSON.stringify({ username, password })
@@ -46,11 +46,11 @@ document.getElementById('loginBtn').addEventListener('click', ()=>{
     if(d.success){
       currentUser = d.user;
       localStorage.setItem('currentUser', JSON.stringify(currentUser));
-      alert(`স্বাগতম ${currentUser.username}!`);
+      alert(`Welcome ${currentUser.username}!`);
       showSummary();
       // Optionally redirect to home after 1 second
       setTimeout(async () => {
-        const result = await confirm('হোমপেজে যেতে চান?');
+        const result = await confirm('Want to go to the home page?');
         if (result) {
           window.location.href = '/';
         }

@@ -2,1862 +2,2122 @@
   "recentQuestions": [
     {
       "id": 1,
-      "question": "জাতিসংঘের বর্তমান মহাসচিব কে?",
+      "question": "Who is the current Secretary-General of the United Nations?",
       "options": [
-        "জ্ঞান",
-        "যুক্তরাষ্ট্র",
-        "আন্তোনিও গুতেরেস",
-        "সাংহাই বন্দর"
+        "Antonio Guterres",
+        "Ban Ki-moon",
+        "Kofi Annan",
+        "Boutros Boutros-Ghali"
       ],
-      "answer": "আন্তোনিও গুতেরেস"
+      "answer": "Antonio Guterres",
+      "topic": "International",
+      "language": "English"
     },
     {
       "id": 2,
-      "question": "ইউরোপীয় ইউনিয়নের সদর দপ্তর কোথায়?",
+      "question": "Where is the headquarters of the European Union?",
       "options": [
-        "ব্রাসেলস, বেলজিয়াম",
-        "আজারবাইজান",
-        "৪৩৫.৬০ বর্গফুট",
-        "ভালোবাসা"
+        "Brussels, Belgium",
+        "Paris, France",
+        "Geneva, Switzerland",
+        "Berlin, Germany"
       ],
-      "answer": "ব্রাসেলস, বেলজিয়াম"
+      "answer": "Brussels, Belgium",
+      "topic": "International",
+      "language": "English"
     },
     {
       "id": 3,
-      "question": "বিশ্বের সবচেয়ে বড় মহাসাগর কোনটি?",
+      "question": "Which is the largest ocean in the world?",
       "options": [
-        "৫ বছর",
-        "প্রশান্ত মহাসাগর",
-        "Deoxyribonucleic Acid",
-        "ভারত"
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
       ],
-      "answer": "প্রশান্ত মহাসাগর"
+      "answer": "Pacific Ocean",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 4,
-      "question": "COP29 জলবায়ু সম্মেলন কোথায় হবে?",
+      "question": "Where was the COP29 climate conference held?",
       "options": [
-        "আজারবাইজান",
-        "সত্য",
-        "Deoxyribonucleic Acid",
-        "বিদ্রোহী কবি"
+        "Azerbaijan",
+        "UAE",
+        "Egypt",
+        "Brazil"
       ],
-      "answer": "আজারবাইজান"
+      "answer": "Azerbaijan",
+      "topic": "International",
+      "language": "English"
     },
     {
       "id": 5,
-      "question": "নোবেল পুরস্কার কোন দেশে দেওয়া হয়?",
+      "question": "In which country are the Nobel Prizes awarded?",
       "options": [
-        "সাংহাই বন্দর",
-        "সুইডেন",
-        "নীরবতা",
-        "হিমু"
+        "Sweden",
+        "Norway",
+        "Switzerland",
+        "Denmark"
       ],
-      "answer": "সুইডেন"
+      "answer": "Sweden",
+      "topic": "International",
+      "language": "English"
     },
     {
       "id": 6,
-      "question": "বিশ্বের সবচেয়ে উঁচু ভবন কোনটি?",
+      "question": "Which is the tallest building in the world?",
       "options": [
-        "গরু",
-        "কাজী নজরুল ইসলাম",
-        "বুর্জ খলিফা, দুবাই",
-        "নিউক্লিয়ার ফিউশন"
+        "Burj Khalifa, Dubai",
+        "Shanghai Tower",
+        "Merdeka 118",
+        "One World Trade Center"
       ],
-      "answer": "বুর্জ খলিফা, দুবাই"
+      "answer": "Burj Khalifa, Dubai",
+      "topic": "General Knowledge",
+      "language": "English"
     },
     {
       "id": 7,
-      "question": "বিশ্বের সবচেয়ে জনবহুল দেশ কোনটি?",
+      "question": "Which is the most populous country in the world?",
       "options": [
-        "গোবি মরুভূমি",
-        "সবুজ ও লাল",
-        "ভারত",
-        "জার্মানি"
+        "India",
+        "China",
+        "USA",
+        "Indonesia"
       ],
-      "answer": "ভারত"
+      "answer": "India",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 8,
-      "question": "জাতিসংঘে কতটি সদস্য রাষ্ট্র আছে?",
+      "question": "How many member states are in the United Nations?",
       "options": [
-        "ডাকঘর",
-        "বৃহস্পতি",
-        "১৯৩",
-        "CPU"
+        "193",
+        "195",
+        "190",
+        "201"
       ],
-      "answer": "১৯৩"
+      "answer": "193",
+      "topic": "International",
+      "language": "English"
     },
     {
       "id": 9,
-      "question": "ইউরোপের সবচেয়ে দীর্ঘ নদী কোনটি?",
+      "question": "Which is the longest river in Europe?",
       "options": [
-        "স্ট্রাসবুর্গ",
-        "মার্টিন কুপার",
-        "ভলগা নদী",
-        "২"
+        "Volga",
+        "Danube",
+        "Rhine",
+        "Elbe"
       ],
-      "answer": "ভলগা নদী"
+      "answer": "Volga",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 10,
-      "question": "আফ্রিকার সবচেয়ে বড় দেশ কোনটি?",
+      "question": "Which is the largest country in Africa?",
       "options": [
-        "আলজেরিয়া",
-        "লোভ",
-        "ভাল্লুক",
-        "৮৬,৪০০"
+        "Algeria",
+        "Nigeria",
+        "Egypt",
+        "Sudan"
       ],
-      "answer": "আলজেরিয়া"
+      "answer": "Algeria",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 11,
-      "question": "বিশ্বের সবচেয়ে ছোট দেশ কোনটি?",
+      "question": "Which is the smallest country in the world?",
       "options": [
-        "অসংজ্ঞায়িত",
-        "কারার ঐ লোহা কপাট",
-        "আলজেরিয়া",
-        "ভ্যাটিকান সিটি"
+        "Vatican City",
+        "Monaco",
+        "San Marino",
+        "Liechtenstein"
       ],
-      "answer": "ভ্যাটিকান সিটি"
+      "answer": "Vatican City",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 12,
-      "question": "জি-২০ এর সদস্য সংখ্যা কত?",
+      "question": "How many members are in the G20?",
       "options": [
-        "২০",
-        "দ্রৌপদী মুর্মু",
-        "ইলিয়াড",
-        "ক্যাসপিয়ান সাগর"
+        "20",
+        "19",
+        "21",
+        "25"
       ],
-      "answer": "২০"
+      "answer": "20",
+      "topic": "International",
+      "language": "English"
     },
     {
       "id": 13,
-      "question": "ইউরোপের সবচেয়ে বড় অর্থনীতি কোনটি?",
+      "question": "Which is the largest economy in Europe?",
       "options": [
-        "জার্মানি",
-        "তাজউদ্দীন আহমদ",
-        "তোয়ালে",
-        "৫০৫০"
+        "Germany",
+        "France",
+        "UK",
+        "Italy"
       ],
-      "answer": "জার্মানি"
+      "answer": "Germany",
+      "topic": "International",
+      "language": "English"
     },
     {
       "id": 14,
-      "question": "এশিয়ার সবচেয়ে বড় মরুভূমি কোনটি?",
+      "question": "Which is the largest desert in Asia?",
       "options": [
-        "গোবি মরুভূমি",
-        "কিয়ার স্টারমার",
-        "জাতীয় সংসদ ভবন",
-        "অভিজ্ঞতা"
+        "Gobi Desert",
+        "Thar Desert",
+        "Karakum Desert",
+        "Arabian Desert"
       ],
-      "answer": "গোবি মরুভূমি"
+      "answer": "Gobi Desert",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 15,
-      "question": "বিশ্বের সবচেয়ে বড় দ্বীপ কোনটি?",
+      "question": "Which is the largest island in the world?",
       "options": [
-        "ত্বক",
-        "গ্রিনল্যান্ড",
-        "চিতা",
-        "সবুজ ও লাল"
+        "Greenland",
+        "New Guinea",
+        "Borneo",
+        "Madagascar"
       ],
-      "answer": "গ্রিনল্যান্ড"
+      "answer": "Greenland",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 16,
-      "question": "বিশ্বের সবচেয়ে বড় মহাদেশ কোনটি?",
+      "question": "Which is the largest continent in the world?",
       "options": [
-        "লোভ",
-        "চট্টগ্রাম",
-        "২০৬",
-        "এশিয়া"
+        "Asia",
+        "Africa",
+        "North America",
+        "Europe"
       ],
-      "answer": "এশিয়া"
+      "answer": "Asia",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 17,
-      "question": "বিশ্বের সবচেয়ে দীর্ঘ প্রাচীর কোনটি?",
+      "question": "Which is the longest wall in the world?",
       "options": [
-        "১৯১৩",
-        "চীনের মহাপ্রাচীর",
-        "বিদ্রোহী কবি",
-        "ব্যাঙ"
+        "Great Wall of China",
+        "Hadrian's Wall",
+        "Berlin Wall",
+        "Wall of Babylon"
       ],
-      "answer": "চীনের মহাপ্রাচীর"
+      "answer": "Great Wall of China",
+      "topic": "General Knowledge",
+      "language": "English"
     },
     {
       "id": 18,
-      "question": "বিশ্বের সবচেয়ে বড় হ্রদ কোনটি?",
+      "question": "Which is the largest lake in the world?",
       "options": [
-        "ক্যাসপিয়ান সাগর",
-        "সত্য",
-        "ভ্লাদিমির পুতিন",
-        "নিউ ইয়র্ক"
+        "Caspian Sea",
+        "Lake Superior",
+        "Lake Victoria",
+        "Lake Baikal"
       ],
-      "answer": "ক্যাসপিয়ান সাগর"
+      "answer": "Caspian Sea",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 19,
-      "question": "বিশ্বের সবচেয়ে বড় বিমানবন্দর কোনটি?",
+      "question": "Which is the largest airport in the world?",
       "options": [
-        "ঘোড়া",
-        "৬২৫",
-        "বুর্জ খলিফা, দুবাই",
-        "কিং ফাহাদ আন্তর্জাতিক বিমানবন্দর, সৌদি আরব"
+        "King Fahd International Airport, Saudi Arabia",
+        "Denver International Airport",
+        "Dubai International Airport",
+        "Beijing Daxing Airport"
       ],
-      "answer": "কিং ফাহাদ আন্তর্জাতিক বিমানবন্দর, সৌদি আরব"
+      "answer": "King Fahd International Airport, Saudi Arabia",
+      "topic": "General Knowledge",
+      "language": "English"
     },
     {
       "id": 20,
-      "question": "বিশ্বের সবচেয়ে বড় বন্দর কোনটি?",
+      "question": "Which is the busiest port in the world?",
       "options": [
-        "গোবি মরুভূমি",
-        "সবুজ ও লাল",
-        "সাংহাই বন্দর",
-        "বিদ্রোহী"
+        "Port of Shanghai",
+        "Port of Singapore",
+        "Port of Rotterdam",
+        "Port of Hong Kong"
       ],
-      "answer": "সাংহাই বন্দর"
+      "answer": "Port of Shanghai",
+      "topic": "General Knowledge",
+      "language": "English"
     },
     {
       "id": 21,
-      "question": "বাংলাদেশের জাতীয় ফুল কোনটি?",
+      "question": "What is the national flower of Bangladesh?",
       "options": [
-        "সত্য",
-        "৩/৪",
-        "৮",
-        "শাপলা"
+        "Water Lily (Shapla)",
+        "Rose",
+        "Lotus",
+        "Marigold"
       ],
-      "answer": "শাপলা"
+      "answer": "Water Lily (Shapla)",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 22,
-      "question": "জাতীয় সংগীত কে লিখেছেন?",
+      "question": "Who wrote the national anthem of Bangladesh?",
       "options": [
-        "শেখ হাসিনা",
-        "৬০",
-        "মেহেরপুর",
-        "রবীন্দ্রনাথ ঠাকুর"
+        "Rabindranath Tagore",
+        "Kazi Nazrul Islam",
+        "Jibanananda Das",
+        "Michael Madhusudan Dutt"
       ],
-      "answer": "রবীন্দ্রনাথ ঠাকুর"
+      "answer": "Rabindranath Tagore",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 23,
-      "question": "প্রথম রাষ্ট্রপতি কে ছিলেন?",
+      "question": "Who was the first President of Bangladesh?",
       "options": [
-        "১৫",
-        "শেখ মুজিবুর রহমান",
-        "রংপুর",
-        "ভলগা নদী"
+        "Sheikh Mujibur Rahman",
+        "Ziaur Rahman",
+        "Tajuddin Ahmad",
+        "Khondaker Mostaq Ahmad"
       ],
-      "answer": "শেখ মুজিবুর রহমান"
+      "answer": "Sheikh Mujibur Rahman",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 24,
-      "question": "জাতীয় পশু কোনটি?",
+      "question": "What is the national animal of Bangladesh?",
       "options": [
-        "রয়েল বেঙ্গল টাইগার",
-        "ঘোড়া",
-        "বুধ",
-        "ইসলামাবাদ"
+        "Royal Bengal Tiger",
+        "Asian Elephant",
+        "Spotted Deer",
+        "Leopard"
       ],
-      "answer": "রয়েল বেঙ্গল টাইগার"
+      "answer": "Royal Bengal Tiger",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 25,
-      "question": "স্বাধীনতার বছর কোনটি?",
+      "question": "In which year did Bangladesh gain independence?",
       "options": [
-        "সত্য",
-        "৫",
-        "১৯৭১",
-        "ব্যাঙ"
+        "1971",
+        "1947",
+        "1952",
+        "1975"
       ],
-      "answer": "১৯৭১"
+      "answer": "1971",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 26,
-      "question": "জাতীয় ফল কোনটি?",
+      "question": "What is the national fruit of Bangladesh?",
       "options": [
-        "১০০০ মিটার",
-        "২৫৫০",
-        "শেখ মুজিবুর রহমান",
-        "কাঁঠাল"
+        "Jackfruit",
+        "Mango",
+        "Banana",
+        "Litchi"
       ],
-      "answer": "কাঁঠাল"
+      "answer": "Jackfruit",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 27,
-      "question": "জাতীয় পাখি কোনটি?",
+      "question": "What is the national bird of Bangladesh?",
       "options": [
-        "১০০০ মি.লি.",
-        "দোয়েল",
-        "কাবাডি",
-        "ত্বক"
+        "Doyel (Magpie Robin)",
+        "Peacock",
+        "Parrot",
+        "Kingfisher"
       ],
-      "answer": "দোয়েল"
+      "answer": "Doyel (Magpie Robin)",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 28,
-      "question": "জাতীয় খেলা কোনটি?",
+      "question": "What is the national sport of Bangladesh?",
       "options": [
-        "৫",
-        "স্ট্রাসবুর্গ",
-        "যুক্তরাষ্ট্র",
-        "কাবাডি"
+        "Kabaddi",
+        "Cricket",
+        "Football",
+        "Hockey"
       ],
-      "answer": "কাবাডি"
+      "answer": "Kabaddi",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 29,
-      "question": "প্রথম নারী প্রধানমন্ত্রী কে ছিলেন?",
+      "question": "Who was the first female Prime Minister of Bangladesh?",
       "options": [
-        "৬৫০",
-        "নন্দিত নরকে",
-        "বেগম খালেদা জিয়া",
-        "১০০০ মি.লি."
+        "Khaleda Zia",
+        "Sheikh Hasina",
+        "Matia Chowdhury",
+        "Dipu Moni"
       ],
-      "answer": "বেগম খালেদা জিয়া"
+      "answer": "Khaleda Zia",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 30,
-      "question": "রাজধানী কোনটি?",
+      "question": "What is the capital of Bangladesh?",
       "options": [
-        "ঢাকা",
-        "৬৫০",
-        "যুক্তরাষ্ট্র",
-        "ক্যাসপিয়ান সাগর"
+        "Dhaka",
+        "Chattogram",
+        "Khulna",
+        "Sylhet"
       ],
-      "answer": "ঢাকা"
+      "answer": "Dhaka",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 31,
-      "question": "জাতীয় পতাকার রঙ কী?",
+      "question": "What are the colors of the national flag of Bangladesh?",
       "options": [
-        "8ম",
-        "১৯৩",
-        "ঢাকা",
-        "সবুজ ও লাল"
+        "Green and Red",
+        "Green and White",
+        "Red and White",
+        "Green and Yellow"
       ],
-      "answer": "সবুজ ও লাল"
+      "answer": "Green and Red",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 32,
-      "question": "মুক্তিযুদ্ধ কত দিন স্থায়ী হয়েছিল?",
+      "question": "How long did the Liberation War of Bangladesh last?",
       "options": [
-        "নারকেল গাছ",
-        "৯ মাস",
-        "৫৫",
-        "অভিজ্ঞতা"
+        "9 months",
+        "6 months",
+        "1 year",
+        "2 years"
       ],
-      "answer": "৯ মাস"
+      "answer": "9 months",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 33,
-      "question": "বাংলাদেশের প্রথম টেস্ট ম্যাচ কোন দলের বিরুদ্ধে হয়েছিল?",
+      "question": "Against which team did Bangladesh play its first Test match?",
       "options": [
-        "৮",
-        "লোভ",
-        "ভারত",
-        "নন্দিত নরকে"
+        "India",
+        "Pakistan",
+        "Sri Lanka",
+        "Zimbabwe"
       ],
-      "answer": "ভারত"
+      "answer": "India",
+      "topic": "Sports",
+      "language": "English"
     },
     {
       "id": 34,
-      "question": "বাংলাদেশের প্রথম স্যাটেলাইটের নাম কী?",
+      "question": "What is the name of Bangladesh's first satellite?",
       "options": [
-        "যুক্তরাষ্ট্র",
-        "বঙ্গবন্ধু-১",
-        "ক্যাসপিয়ান সাগর",
-        "রংপুর"
+        "Bangabandhu-1",
+        "Sonar Bangla-1",
+        "Padma-1",
+        "Bijoy-1"
       ],
-      "answer": "বঙ্গবন্ধু-১"
+      "answer": "Bangabandhu-1",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 35,
-      "question": "জাতীয় সংসদে আসন সংখ্যা কত?",
+      "question": "How many seats are in the National Parliament of Bangladesh?",
       "options": [
-        "ক্যাসপিয়ান সাগর",
-        "প্রশান্ত মহাসাগর",
-        "বেগম খালেদা জিয়া",
-        "৩০০"
+        "300",
+        "350",
+        "250",
+        "400"
       ],
-      "answer": "৩০০"
+      "answer": "300",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 36,
-      "question": "বাংলাদেশের মুদ্রার নাম কী?",
+      "question": "What is the currency of Bangladesh?",
       "options": [
-        "সত্য",
-        "অভিজ্ঞতা",
-        "টাকা",
-        "রূপপুর"
+        "Taka",
+        "Rupee",
+        "Dinar",
+        "Ringgit"
       ],
-      "answer": "টাকা"
+      "answer": "Taka",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 37,
-      "question": "বাংলাদেশের সবচেয়ে বড় জেলা কোনটি?",
+      "question": "Which is the largest district of Bangladesh?",
       "options": [
-        "রংপুর",
-        "মেঘনাদবধ কাব্য",
-        "নীল আর্মস্ট্রং",
-        "১০০০ মিটার"
+        "Rangpur",
+        "Rangamati",
+        "Chattogram",
+        "Mymensingh"
       ],
-      "answer": "রংপুর"
+      "answer": "Rangpur",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 38,
-      "question": "বাংলাদেশের সবচেয়ে ছোট জেলা কোনটি?",
+      "question": "Which is the smallest district of Bangladesh?",
       "options": [
-        "৩০০",
-        "মেহেরপুর",
-        "৮৬,৪০০",
-        "অভিজ্ঞতা"
+        "Meherpur",
+        "Narail",
+        "Jhalokati",
+        "Feni"
       ],
-      "answer": "মেহেরপুর"
+      "answer": "Meherpur",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 39,
-      "question": "বাংলাদেশের সবচেয়ে বড় নদী কোনটি?",
+      "question": "Which is the largest river of Bangladesh?",
       "options": [
-        "সত্য",
-        "গোবি মরুভূমি",
-        "পদ্মা",
-        "পাখি"
+        "Padma",
+        "Meghna",
+        "Jamuna",
+        "Karnaphuli"
       ],
-      "answer": "পদ্মা"
+      "answer": "Padma",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 40,
-      "question": "বাংলাদেশের সবচেয়ে বড় সমুদ্রবন্দর কোনটি?",
+      "question": "Which is the largest seaport of Bangladesh?",
       "options": [
-        "চট্টগ্রাম",
-        "ব্যাঙ",
-        "হ্যামলেট",
-        "২৫৫০"
+        "Chattogram",
+        "Mongla",
+        "Payra",
+        "Matarbari"
       ],
-      "answer": "চট্টগ্রাম"
+      "answer": "Chattogram",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 41,
-      "question": "ভারতের বর্তমান প্রধানমন্ত্রী কে?",
+      "question": "Who is the current Prime Minister of India?",
       "options": [
-        "কাঁঠাল (কাঁঠাল হাসি)",
-        "অভিজ্ঞতা",
-        "নরেন্দ্র মোদি",
-        "পাখি"
+        "Narendra Modi",
+        "Rahul Gandhi",
+        "Amit Shah",
+        "Manmohan Singh"
       ],
-      "answer": "নরেন্দ্র মোদি"
+      "answer": "Narendra Modi",
+      "topic": "Current Affairs",
+      "language": "English"
     },
     {
       "id": 42,
-      "question": "যুক্তরাষ্ট্রের বর্তমান প্রেসিডেন্ট কে?",
+      "question": "Who is the current President of the USA?",
       "options": [
-        "ডাকঘর",
-        "ডোনাল্ড ট্রাম্প",
-        "১০",
-        "১,৪,৯,১৬,২৫,৩৬,৪৯,৬৪,৮১,১০০"
+        "Donald Trump",
+        "Joe Biden",
+        "Barack Obama",
+        "Kamala Harris"
       ],
-      "answer": "ডোনাল্ড ট্রাম্প"
+      "answer": "Donald Trump",
+      "topic": "Current Affairs",
+      "language": "English"
     },
     {
       "id": 43,
-      "question": "বাংলাদেশের বর্তমান প্রধানমন্ত্রী কে?",
+      "question": "Who is the Prime Minister of Bangladesh (as of the question bank)?",
       "options": [
-        "আনুমানিক ২.৪৭ একর",
-        "১২০",
-        "শেখ হাসিনা",
-        "৫৫"
+        "Sheikh Hasina",
+        "Khaleda Zia",
+        "Muhammad Yunus",
+        "Fakhruddin Ahmed"
       ],
-      "answer": "শেখ হাসিনা"
+      "answer": "Sheikh Hasina",
+      "topic": "Current Affairs",
+      "language": "English"
     },
     {
       "id": 44,
-      "question": "যুক্তরাজ্যের বর্তমান প্রধানমন্ত্রী কে?",
+      "question": "Who is the current Prime Minister of the UK?",
       "options": [
-        "ভারত",
-        "৩২",
-        "৪",
-        "কিয়ার স্টারমার"
+        "Keir Starmer",
+        "Rishi Sunak",
+        "Boris Johnson",
+        "Liz Truss"
       ],
-      "answer": "কিয়ার স্টারমার"
+      "answer": "Keir Starmer",
+      "topic": "Current Affairs",
+      "language": "English"
     },
     {
       "id": 45,
-      "question": "জাতিসংঘ নিরাপত্তা পরিষদের স্থায়ী সদস্য কয়টি দেশ?",
+      "question": "How many permanent members are in the UN Security Council?",
       "options": [
-        "৫",
-        "১৫",
-        "শি জিনপিং",
-        "হাসি"
+        "5",
+        "10",
+        "15",
+        "7"
       ],
-      "answer": "৫"
+      "answer": "5",
+      "topic": "International",
+      "language": "English"
     },
     {
       "id": 46,
-      "question": "পাকিস্তানের রাজধানী কোনটি?",
+      "question": "What is the capital of Pakistan?",
       "options": [
-        "ইসলামাবাদ",
-        "৫০৫০",
-        "গরু",
-        "আলজেরিয়া"
+        "Islamabad",
+        "Karachi",
+        "Lahore",
+        "Rawalpindi"
       ],
-      "answer": "ইসলামাবাদ"
+      "answer": "Islamabad",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 47,
-      "question": "চীনের বর্তমান প্রেসিডেন্ট কে?",
+      "question": "Who is the current President of China?",
       "options": [
-        "অভিজ্ঞতা",
-        "শি জিনপিং",
-        "৮",
-        "আনুমানিক ১.৬ কিমি"
+        "Xi Jinping",
+        "Li Keqiang",
+        "Hu Jintao",
+        "Wang Yi"
       ],
-      "answer": "শি জিনপিং"
+      "answer": "Xi Jinping",
+      "topic": "Current Affairs",
+      "language": "English"
     },
     {
       "id": 48,
-      "question": "রাশিয়ার বর্তমান প্রেসিডেন্ট কে?",
+      "question": "Who is the current President of Russia?",
       "options": [
-        "নীল তিমি",
-        "কলকাতা",
-        "ভ্লাদিমির পুতিন",
-        "৮৬,৪০০"
+        "Vladimir Putin",
+        "Dmitry Medvedev",
+        "Sergey Lavrov",
+        "Mikhail Mishustin"
       ],
-      "answer": "ভ্লাদিমির পুতিন"
+      "answer": "Vladimir Putin",
+      "topic": "Current Affairs",
+      "language": "English"
     },
     {
       "id": 49,
-      "question": "ইউরোপীয় পার্লামেন্টের সদর দপ্তর কোথায়?",
+      "question": "Where is the headquarters of the European Parliament?",
       "options": [
-        "স্ট্রাসবুর্গ",
-        "3টি",
-        "২৫৫০",
-        "অভিজ্ঞতা"
+        "Strasbourg",
+        "Brussels",
+        "Luxembourg",
+        "Frankfurt"
       ],
-      "answer": "স্ট্রাসবুর্গ"
+      "answer": "Strasbourg",
+      "topic": "International",
+      "language": "English"
     },
     {
       "id": 50,
-      "question": "বাংলাদেশের সংবিধান কবে গৃহীত হয়?",
+      "question": "When was the Constitution of Bangladesh adopted?",
       "options": [
-        "১৯৭২",
-        "গ্রিনল্যান্ড",
-        "১০০ সেমি",
-        "১০২৪ কেবি"
+        "1972",
+        "1971",
+        "1973",
+        "1975"
       ],
-      "answer": "১৯৭২"
+      "answer": "1972",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 51,
-      "question": "ভারতের রাষ্ট্রপতি কে?",
+      "question": "Who is the President of India?",
       "options": [
-        "২০৬",
-        "৬২৫",
-        "অভিজ্ঞতা",
-        "দ্রৌপদী মুর্মু"
+        "Droupadi Murmu",
+        "Ram Nath Kovind",
+        "Pranab Mukherjee",
+        "Pratibha Patil"
       ],
-      "answer": "দ্রৌপদী মুর্মু"
+      "answer": "Droupadi Murmu",
+      "topic": "Current Affairs",
+      "language": "English"
     },
     {
       "id": 52,
-      "question": "যুক্তরাষ্ট্রের কংগ্রেসে কয়টি কক্ষ আছে?",
+      "question": "How many chambers are in the US Congress?",
       "options": [
-        "২",
-        "উপন্যাস",
-        "১২০",
-        "সময়"
+        "2",
+        "1",
+        "3",
+        "4"
       ],
-      "answer": "২"
+      "answer": "2",
+      "topic": "General Knowledge",
+      "language": "English"
     },
     {
       "id": 53,
-      "question": "বাংলাদেশের জাতীয় নির্বাচন কত বছর পরপর হয়?",
+      "question": "How often are national elections held in Bangladesh?",
       "options": [
-        "৫ বছর",
-        "ব্যাঙ",
-        "সুফিয়া কামাল",
-        "জার্মানি"
+        "Every 5 years",
+        "Every 4 years",
+        "Every 6 years",
+        "Every 3 years"
       ],
-      "answer": "৫ বছর"
+      "answer": "Every 5 years",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 54,
-      "question": "জাতিসংঘের সদর দপ্তর কোথায়?",
+      "question": "Where is the headquarters of the United Nations?",
       "options": [
-        "লন্ডন",
-        "আলজেরিয়া",
-        "নিউ ইয়র্ক",
-        "কাঁঠাল"
+        "New York",
+        "Geneva",
+        "Paris",
+        "London"
       ],
-      "answer": "নিউ ইয়র্ক"
+      "answer": "New York",
+      "topic": "International",
+      "language": "English"
     },
     {
       "id": 55,
-      "question": "বাংলাদেশের প্রথম প্রধানমন্ত্রী কে ছিলেন?",
+      "question": "Who was the first Prime Minister of Bangladesh?",
       "options": [
-        "শুক্র",
-        "তাজউদ্দীন আহমদ",
-        "ভালোবাসা",
-        "চিতা"
+        "Tajuddin Ahmad",
+        "Sheikh Mujibur Rahman",
+        "Ziaur Rahman",
+        "M. Mansur Ali"
       ],
-      "answer": "তাজউদ্দীন আহমদ"
+      "answer": "Tajuddin Ahmad",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 56,
-      "question": "বাংলাদেশের জাতীয় সংসদের নাম কী?",
+      "question": "What is the name of the parliament building of Bangladesh?",
       "options": [
-        "শেখ মুজিবুর রহমান",
-        "জাতীয় সংসদ ভবন",
-        "মিথ্যা",
-        "১৯৩"
+        "Jatiya Sangsad Bhaban",
+        "Bangabhaban",
+        "Ganabhaban",
+        "Secretariat"
       ],
-      "answer": "জাতীয় সংসদ ভবন"
+      "answer": "Jatiya Sangsad Bhaban",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 57,
-      "question": "বাংলাদেশের বর্তমান রাষ্ট্রপতি কে?",
+      "question": "Who is the current President of Bangladesh (as of the question bank)?",
       "options": [
-        "১০০০ মি.লি.",
-        "সবুজ ও লাল",
-        "মোহাম্মদ সাহাবুদ্দিন",
-        "নিউক্লিয়ার ফিউশন"
+        "Mohammed Shahabuddin",
+        "Abdul Hamid",
+        "Zillur Rahman",
+        "Iajuddin Ahmed"
       ],
-      "answer": "মোহাম্মদ সাহাবুদ্দিন"
+      "answer": "Mohammed Shahabuddin",
+      "topic": "Current Affairs",
+      "language": "English"
     },
     {
       "id": 58,
-      "question": "ভারতের রাজধানী কোনটি?",
+      "question": "What is the capital of India?",
       "options": [
-        "নীল তিমি",
-        "নয়াদিল্লি",
-        "ভলগা নদী",
-        "যুক্তরাষ্ট্র"
+        "New Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Chennai"
       ],
-      "answer": "নয়াদিল্লি"
+      "answer": "New Delhi",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 59,
-      "question": "যুক্তরাষ্ট্রের রাজধানী কোনটি?",
+      "question": "What is the capital of the USA?",
       "options": [
-        "ভ্লাদিমির পুতিন",
-        "রয়েল বেঙ্গল টাইগার",
-        "সত্য",
-        "ওয়াশিংটন ডিসি"
+        "Washington DC",
+        "New York",
+        "Los Angeles",
+        "Chicago"
       ],
-      "answer": "ওয়াশিংটন ডিসি"
+      "answer": "Washington DC",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 60,
-      "question": "যুক্তরাজ্যের রাজধানী কোনটি?",
+      "question": "What is the capital of the UK?",
       "options": [
-        "3টি",
-        "৫",
-        "৮",
-        "লন্ডন"
+        "London",
+        "Manchester",
+        "Birmingham",
+        "Edinburgh"
       ],
-      "answer": "লন্ডন"
+      "answer": "London",
+      "topic": "Geography",
+      "language": "English"
     },
     {
       "id": 61,
-      "question": "পৃথিবীর সবচেয়ে কাছের গ্রহ কোনটি?",
+      "question": "Which planet is closest to Earth?",
       "options": [
-        "শুক্র",
-        "নয়াদিল্লি",
-        "ভারত",
-        "কিং ফাহাদ আন্তর্জাতিক বিমানবন্দর, সৌদি আরব"
+        "Venus",
+        "Mars",
+        "Mercury",
+        "Jupiter"
       ],
-      "answer": "শুক্র"
+      "answer": "Venus",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 62,
-      "question": "সৌরজগতের সবচেয়ে বড় গ্রহ কোনটি?",
+      "question": "Which is the largest planet in the solar system?",
       "options": [
-        "বৃহস্পতি",
-        "পাখি",
-        "গরু",
-        "ত্বক"
+        "Jupiter",
+        "Saturn",
+        "Neptune",
+        "Earth"
       ],
-      "answer": "বৃহস্পতি"
+      "answer": "Jupiter",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 63,
-      "question": "ইন্টারনেটের জনক কে?",
+      "question": "Who is known as the father of the Internet?",
       "options": [
-        "ভিন্ট সার্ফ",
-        "আলজেরিয়া",
-        "২০৬",
-        "ভারত"
+        "Vint Cerf",
+        "Tim Berners-Lee",
+        "Bill Gates",
+        "Steve Jobs"
       ],
-      "answer": "ভিন্ট সার্ফ"
+      "answer": "Vint Cerf",
+      "topic": "Technology",
+      "language": "English"
     },
     {
       "id": 64,
-      "question": "প্রথম কৃত্রিম উপগ্রহের নাম কী?",
+      "question": "What was the name of the first artificial satellite?",
       "options": [
-        "ব্রাসেলস, বেলজিয়াম",
-        "৩০০",
-        "স্পুটনিক-১",
-        "১০০০ গ্রাম"
+        "Sputnik-1",
+        "Explorer-1",
+        "Vanguard-1",
+        "Apollo-1"
       ],
-      "answer": "স্পুটনিক-১"
+      "answer": "Sputnik-1",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 65,
-      "question": "মানুষের শরীরে সবচেয়ে বড় অঙ্গ কোনটি?",
+      "question": "Which is the largest organ of the human body?",
       "options": [
-        "সুইডেন",
-        "ত্বক",
-        "লোভ",
-        "চীনের মহাপ্রাচীর"
+        "Skin",
+        "Liver",
+        "Brain",
+        "Lungs"
       ],
-      "answer": "ত্বক"
+      "answer": "Skin",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 66,
-      "question": "DNA-এর পূর্ণরূপ কী?",
+      "question": "What is the full form of DNA?",
       "options": [
         "Deoxyribonucleic Acid",
-        "১২",
-        "ভাল্লুক",
-        "রংপুর"
+        "Dinucleic Acid",
+        "Deoxyribose Nitric Acid",
+        "Dual Nucleic Acid"
       ],
-      "answer": "Deoxyribonucleic Acid"
+      "answer": "Deoxyribonucleic Acid",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 67,
-      "question": "প্রথম কম্পিউটার কে আবিষ্কার করেছিলেন?",
+      "question": "Who invented the first computer?",
       "options": [
-        "সত্য",
-        "১০২৪ জিবি",
-        "চার্লস ব্যাবেজ",
-        "মেহেরপুর"
+        "Charles Babbage",
+        "Alan Turing",
+        "John von Neumann",
+        "Blaise Pascal"
       ],
-      "answer": "চার্লস ব্যাবেজ"
+      "answer": "Charles Babbage",
+      "topic": "Technology",
+      "language": "English"
     },
     {
       "id": 68,
-      "question": "সূর্যের শক্তির উৎস কী?",
+      "question": "What is the source of the Sun's energy?",
       "options": [
-        "হাসি",
-        "৫৫",
-        "হিমু",
-        "নিউক্লিয়ার ফিউশন"
+        "Nuclear fusion",
+        "Nuclear fission",
+        "Chemical burning",
+        "Gravitational collapse"
       ],
-      "answer": "নিউক্লিয়ার ফিউশন"
+      "answer": "Nuclear fusion",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 69,
-      "question": "ইলন মাস্কের মহাকাশ সংস্থার নাম কী?",
+      "question": "What is the name of Elon Musk's space company?",
       "options": [
-        "স্পেসএক্স",
-        "ক্যাসপিয়ান সাগর",
-        "অভিজ্ঞতা",
-        "নীরবতা"
+        "SpaceX",
+        "Blue Origin",
+        "Virgin Galactic",
+        "NASA"
       ],
-      "answer": "স্পেসএক্স"
+      "answer": "SpaceX",
+      "topic": "Technology",
+      "language": "English"
     },
     {
       "id": 70,
-      "question": "পৃথিবীর সবচেয়ে দ্রুতগামী প্রাণী কোনটি?",
+      "question": "Which is the fastest land animal on Earth?",
       "options": [
-        "ক্যাসপিয়ান সাগর",
-        "লোভ",
-        "৪৩৫.৬০ বর্গফুট",
-        "চিতা"
+        "Cheetah",
+        "Lion",
+        "Horse",
+        "Greyhound"
       ],
-      "answer": "চিতা"
+      "answer": "Cheetah",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 71,
-      "question": "মানুষের শরীরে কতটি হাড় আছে?",
+      "question": "How many bones are in the human body?",
       "options": [
-        "রবীন্দ্রনাথ ঠাকুর",
-        "২০৬",
-        "অসংজ্ঞায়িত",
-        "ডোনাল্ড ট্রাম্প"
+        "206",
+        "208",
+        "210",
+        "201"
       ],
-      "answer": "২০৬"
+      "answer": "206",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 72,
-      "question": "মানুষের হৃদপিণ্ডে কয়টি প্রকোষ্ঠ আছে?",
+      "question": "How many chambers does the human heart have?",
       "options": [
-        "ইসলামাবাদ",
-        "৪",
-        "সময়",
-        "৫ বছর"
+        "4",
+        "2",
+        "3",
+        "5"
       ],
-      "answer": "৪"
+      "answer": "4",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 73,
-      "question": "পৃথিবীর সবচেয়ে বড় প্রাণী কোনটি?",
+      "question": "Which is the largest animal on Earth?",
       "options": [
-        "আজারবাইজান",
-        "বুধ",
-        "নীল তিমি",
-        "ভ্লাদিমির পুতিন"
+        "Blue Whale",
+        "African Elephant",
+        "Giraffe",
+        "Sperm Whale"
       ],
-      "answer": "নীল তিমি"
+      "answer": "Blue Whale",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 74,
-      "question": "বিদ্যুতের একক কী?",
+      "question": "What is the unit of electric potential?",
       "options": [
-        "১২",
-        "মেহেরপুর",
-        "লোভ",
-        "ভোল্ট"
+        "Volt",
+        "Ampere",
+        "Watt",
+        "Ohm"
       ],
-      "answer": "ভোল্ট"
+      "answer": "Volt",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 75,
-      "question": "কম্পিউটারের মস্তিষ্ক কোনটি?",
+      "question": "What is called the brain of the computer?",
       "options": [
-        "চিতা",
-        "সম্মান",
-        "নিউ ইয়র্ক",
-        "CPU"
+        "CPU",
+        "RAM",
+        "Hard Disk",
+        "Motherboard"
       ],
-      "answer": "CPU"
+      "answer": "CPU",
+      "topic": "Technology",
+      "language": "English"
     },
     {
       "id": 76,
-      "question": "প্রথম মোবাইল ফোন কে তৈরি করেছিলেন?",
+      "question": "Who made the first mobile phone?",
       "options": [
-        "চট্টগ্রাম",
-        "মার্টিন কুপার",
-        "ত্বক",
-        "মেঘনাদবধ কাব্য"
+        "Martin Cooper",
+        "Alexander Graham Bell",
+        "Steve Jobs",
+        "Nikola Tesla"
       ],
-      "answer": "মার্টিন কুপার"
+      "answer": "Martin Cooper",
+      "topic": "Technology",
+      "language": "English"
     },
     {
       "id": 77,
-      "question": "সৌরজগতের সবচেয়ে ছোট গ্রহ কোনটি?",
+      "question": "Which is the smallest planet in the solar system?",
       "options": [
-        "ব্যাঙ",
-        "বানর",
-        "জার্মানি",
-        "বুধ"
+        "Mercury",
+        "Mars",
+        "Venus",
+        "Pluto"
       ],
-      "answer": "বুধ"
+      "answer": "Mercury",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 78,
-      "question": "চাঁদে প্রথম মানুষ কে গিয়েছিলেন?",
+      "question": "Who was the first person on the Moon?",
       "options": [
-        "নীল আর্মস্ট্রং",
-        "গোবি মরুভূমি",
-        "নয়াদিল্লি",
-        "শাপলা"
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Michael Collins"
       ],
-      "answer": "নীল আর্মস্ট্রং"
+      "answer": "Neil Armstrong",
+      "topic": "Science",
+      "language": "English"
     },
     {
       "id": 79,
-      "question": "বাংলাদেশের প্রথম পারমাণবিক বিদ্যুৎকেন্দ্র কোথায়?",
+      "question": "Where is Bangladesh's first nuclear power plant located?",
       "options": [
-        "৩০০",
-        "আনন্দ",
-        "রূপপুর",
-        "আনুমানিক ১.৬ কিমি"
+        "Rooppur",
+        "Savar",
+        "Gazipur",
+        "Ishwardi Town"
       ],
-      "answer": "রূপপুর"
+      "answer": "Rooppur",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 80,
-      "question": "গীতাঞ্জলি কার লেখা?",
+      "question": "Who wrote Gitanjali?",
       "options": [
-        "বৃহস্পতি",
-        "বঙ্গবন্ধু-১",
-        "রবীন্দ্রনাথ ঠাকুর",
-        "কাজী নজরুল ইসলাম"
+        "Rabindranath Tagore",
+        "Kazi Nazrul Islam",
+        "Jibanananda Das",
+        "Sarat Chandra"
       ],
-      "answer": "রবীন্দ্রনাথ ঠাকুর"
+      "answer": "Rabindranath Tagore",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 81,
-      "question": "শেক্সপিয়ারের বিখ্যাত নাটক কোনটি?",
+      "question": "Which is Shakespeare's famous play?",
       "options": [
-        "হ্যামলেট",
-        "শি জিনপিং",
-        "রবীন্দ্রনাথ ঠাকুর",
-        "কাজী নজরুল ইসলাম"
+        "Hamlet",
+        "Paradise Lost",
+        "The Odyssey",
+        "War and Peace"
       ],
-      "answer": "হ্যামলেট"
+      "answer": "Hamlet",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 82,
-      "question": "হুমায়ূন আহমেদের প্রথম উপন্যাস কোনটি?",
+      "question": "What was Humayun Ahmed's first novel?",
       "options": [
-        "নয়াদিল্লি",
-        "শাপলা",
-        "নন্দিত নরকে",
-        "বঙ্গবন্ধু-১"
+        "Nondito Noroke",
+        "Himur Hate Koekti Nil Poddo",
+        "Shonkhonil Karagar",
+        "Debi"
       ],
-      "answer": "নন্দিত নরকে"
+      "answer": "Nondito Noroke",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 83,
-      "question": "কাজী নজরুল ইসলামকে কী নামে ডাকা হয়?",
+      "question": "What is Kazi Nazrul Islam known as?",
       "options": [
-        "মোহাম্মদ সাহাবুদ্দিন",
-        "আগামীকাল",
-        "বিদ্রোহী কবি",
-        "রবীন্দ্রনাথ ঠাকুর"
+        "The Rebel Poet",
+        "The Nature Poet",
+        "The People's Poet",
+        "The Modern Poet"
       ],
-      "answer": "বিদ্রোহী কবি"
+      "answer": "The Rebel Poet",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 84,
-      "question": "বাংলাদেশের জাতীয় কবি কে?",
+      "question": "Who is the national poet of Bangladesh?",
       "options": [
-        "১০০০ মি.লি.",
-        "কাজী নজরুল ইসলাম",
-        "ভিন্ট সার্ফ",
-        "ভোল্ট"
+        "Kazi Nazrul Islam",
+        "Rabindranath Tagore",
+        "Jasimuddin",
+        "Shamsur Rahman"
       ],
-      "answer": "কাজী নজরুল ইসলাম"
+      "answer": "Kazi Nazrul Islam",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 85,
-      "question": "মাইকেল মধুসূদন দত্ত কোন কাব্যের জন্য বিখ্যাত?",
+      "question": "Michael Madhusudan Dutt is famous for which epic?",
       "options": [
-        "মোহাম্মদ সাহাবুদ্দিন",
-        "মেঘনাদবধ কাব্য",
-        "ঢাকা",
-        "কারার ঐ লোহা কপাট"
+        "Meghnad Badh Kavya",
+        "Gitanjali",
+        "Agnibeena",
+        "Sonar Tori"
       ],
-      "answer": "মেঘনাদবধ কাব্য"
+      "answer": "Meghnad Badh Kavya",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 86,
-      "question": "হ্যারি পটার সিরিজের লেখক কে?",
+      "question": "Who is the author of the Harry Potter series?",
       "options": [
-        "জে. কে. রাউলিং",
-        "নারকেল গাছ",
-        "কিয়ার স্টারমার",
-        "স্ট্রাসবুর্গ"
+        "J. K. Rowling",
+        "J. R. R. Tolkien",
+        "Roald Dahl",
+        "C. S. Lewis"
       ],
-      "answer": "জে. কে. রাউলিং"
+      "answer": "J. K. Rowling",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 87,
-      "question": "বিশ্বসাহিত্যের প্রথম মহাকাব্য কোনটি?",
+      "question": "Which is the first epic of world literature?",
       "options": [
-        "রবীন্দ্রনাথ ঠাকুর",
-        "৮৬,৪০০",
-        "ইলিয়াড",
-        "সত্য"
+        "The Iliad",
+        "The Odyssey",
+        "Epic of Gilgamesh",
+        "Ramayana"
       ],
-      "answer": "ইলিয়াড"
+      "answer": "The Iliad",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 88,
-      "question": "রবীন্দ্রনাথ ঠাকুর কোন সালে নোবেল পান?",
+      "question": "In which year did Rabindranath Tagore win the Nobel Prize?",
       "options": [
-        "৬৫০",
-        "চট্টগ্রাম",
-        "দ্রৌপদী মুর্মু",
-        "১৯১৩"
+        "1913",
+        "1911",
+        "1915",
+        "1921"
       ],
-      "answer": "১৯১৩"
+      "answer": "1913",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 89,
-      "question": "সেলিনা হোসেন কোন ধারার লেখক?",
+      "question": "Which is Sarat Chandra Chattopadhyay's famous novel?",
       "options": [
-        "মোহাম্মদ সাহাবুদ্দিন",
-        "১৯৭২",
-        "৩০০",
-        "উপন্যাস"
+        "Devdas",
+        "Gora",
+        "Pather Panchali",
+        "Kapalkundala"
       ],
-      "answer": "উপন্যাস"
+      "answer": "Devdas",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 90,
-      "question": "শরৎচন্দ্র চট্টোপাধ্যায়ের বিখ্যাত উপন্যাস কোনটি?",
+      "question": "What type of literature did Jules Verne write?",
       "options": [
-        "১০২৪ এমবি",
-        "নীরবতা",
-        "দেবদাস",
-        "১০০০ মি.লি."
+        "Science fiction",
+        "Romance",
+        "Horror",
+        "Biography"
       ],
-      "answer": "দেবদাস"
+      "answer": "Science fiction",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 91,
-      "question": "জুল ভার্ন কোন ধরনের সাহিত্য লিখেছেন?",
+      "question": "Who was the first female poet of Bangladesh?",
       "options": [
-        "অভিজ্ঞতা",
-        "৮৬,৪০০",
-        "বিজ্ঞান কল্পকাহিনী",
-        "অসংজ্ঞায়িত"
+        "Sufia Kamal",
+        "Begum Rokeya",
+        "Nilima Ibrahim",
+        "Selina Hossain"
       ],
-      "answer": "বিজ্ঞান কল্পকাহিনী"
+      "answer": "Sufia Kamal",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 92,
-      "question": "বাংলাদেশের প্রথম মহিলা কবি কে?",
+      "question": "Where was Rabindranath Tagore born?",
       "options": [
-        "সুফিয়া কামাল",
-        "১২০",
-        "কলকাতা",
-        "দোয়েল"
+        "Kolkata",
+        "Dhaka",
+        "Shantiniketan",
+        "Jessore"
       ],
-      "answer": "সুফিয়া কামাল"
+      "answer": "Kolkata",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 93,
-      "question": "রবীন্দ্রনাথ ঠাকুরের জন্মস্থান কোথায়?",
+      "question": "Which is Nazrul's famous poem?",
       "options": [
-        "ত্বক",
-        "কলকাতা",
-        "১৯৭১",
-        "বিদ্রোহী কবি"
+        "Bidrohi",
+        "Banalata Sen",
+        "Sonar Tori",
+        "Kabar"
       ],
-      "answer": "কলকাতা"
+      "answer": "Bidrohi",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 94,
-      "question": "নজরুলের বিখ্যাত কবিতা কোনটি?",
+      "question": "Who is Humayun Ahmed's popular fictional character?",
       "options": [
-        "শি জিনপিং",
-        "বঙ্গবন্ধু-১",
-        "বিদ্রোহী",
-        "নরেন্দ্র মোদি"
+        "Himu",
+        "Feluda",
+        "Byomkesh",
+        "Kakababu"
       ],
-      "answer": "বিদ্রোহী"
+      "answer": "Himu",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 95,
-      "question": "মধুসূদন দত্ত কোন দেশে জন্মগ্রহণ করেন?",
+      "question": "Which is Rabindranath Tagore's famous play?",
       "options": [
-        "অসংজ্ঞায়িত",
-        "ভারত",
-        "ক্যাসপিয়ান সাগর",
-        "সাংহাই বন্দর"
+        "Dak Ghar",
+        "Raktakarabi",
+        "Both of these",
+        "None of these"
       ],
-      "answer": "ভারত"
+      "answer": "Both of these",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 96,
-      "question": "হুমায়ূন আহমেদের জনপ্রিয় চরিত্র কোনটি?",
+      "question": "Which is Nazrul's famous song?",
       "options": [
-        "ভিন্ট সার্ফ",
-        "দ্রৌপদী মুর্মু",
-        "ভবিষ্যৎ",
-        "হিমু"
+        "Karar Oi Louho Kopat",
+        "Amar Sonar Bangla",
+        "Dhono Dhanno",
+        "Purano Sei Diner Kotha"
       ],
-      "answer": "হিমু"
+      "answer": "Karar Oi Louho Kopat",
+      "topic": "Literature",
+      "language": "English"
     },
     {
       "id": 97,
-      "question": "রবীন্দ্রনাথ ঠাকুরের বিখ্যাত নাটক কোনটি?",
+      "question": "12 x 12 = ?",
       "options": [
-        "ডাকঘর",
-        "চিতা",
-        "গানের মাছ",
-        "বানর"
+        "144",
+        "124",
+        "132",
+        "148"
       ],
-      "answer": "ডাকঘর"
+      "answer": "144",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 98,
-      "question": "নজরুলের বিখ্যাত গান কোনটি?",
+      "question": "Square root of 25 = ?",
       "options": [
-        "চার্লস ব্যাবেজ",
-        "কারার ঐ লোহা কপাট",
-        "মেঘনাদবধ কাব্য",
-        "গরু"
+        "5",
+        "4",
+        "6",
+        "25"
       ],
-      "answer": "কারার ঐ লোহা কপাট"
+      "answer": "5",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 99,
-      "question": "শরৎচন্দ্র চট্টোপাধ্যায়ের ডাকনাম কী?",
+      "question": "100 / 4 = ?",
       "options": [
-        "১,৪,৯,১৬,২৫,৩৬,৪৯,৬৪,৮১,১০০",
-        "ভালোবাসা",
-        "১৫",
-        "কলমের যাদুকর"
+        "25",
+        "20",
+        "40",
+        "24"
       ],
-      "answer": "কলমের যাদুকর"
+      "answer": "25",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 100,
-      "question": "১২ × ১২ = কত?",
+      "question": "2 to the power 5 = ?",
       "options": [
-        "8ম",
-        "এশিয়া",
-        "অভিজ্ঞতা",
-        "১৪৪"
+        "32",
+        "25",
+        "64",
+        "16"
       ],
-      "answer": "১৪৪"
+      "answer": "32",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 101,
-      "question": "√২৫ = কত?",
+      "question": "Sum of numbers from 1 to 10 = ?",
       "options": [
-        "অভিজ্ঞতা",
-        "বেগম খালেদা জিয়া",
-        "৫",
-        "১০০০"
+        "55",
+        "50",
+        "45",
+        "60"
       ],
-      "answer": "৫"
+      "answer": "55",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 102,
-      "question": "১০০ ভাগ ৪ = কত?",
+      "question": "What is 75% as a fraction?",
       "options": [
-        "গরু",
-        "ভালোবাসা",
-        "১০০০ মিটার",
-        "২৫"
+        "3/4",
+        "2/3",
+        "4/5",
+        "1/2"
       ],
-      "answer": "২৫"
+      "answer": "3/4",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 103,
-      "question": "২ এর ঘাত ৫ = কত?",
+      "question": "What is the approximate value of Pi?",
       "options": [
-        "ভ্যাটিকান সিটি",
-        "৩২",
-        "১৯৭১",
-        "আন্তোনিও গুতেরেস"
+        "3.14",
+        "3.41",
+        "2.14",
+        "3.04"
       ],
-      "answer": "৩২"
+      "answer": "3.14",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 104,
-      "question": "১ থেকে ১০ পর্যন্ত সংখ্যার যোগফল কত?",
+      "question": "0 divided by any number = ?",
       "options": [
-        "দ্রৌপদী মুর্মু",
-        "রবীন্দ্রনাথ ঠাকুর",
-        "সময়",
-        "৫৫"
+        "0",
+        "1",
+        "Undefined",
+        "Infinity"
       ],
-      "answer": "৫৫"
+      "answer": "0",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 105,
-      "question": "৭৫% এর ভগ্নাংশ রূপ কী?",
+      "question": "Any number divided by 0 = ?",
       "options": [
-        "২৫",
-        "ক্ষুধা",
-        "সময়",
-        "৩/৪"
+        "Undefined",
+        "0",
+        "1",
+        "Infinity"
       ],
-      "answer": "৩/৪"
+      "answer": "Undefined",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 106,
-      "question": "পাই এর মান আনুমানিক কত?",
+      "question": "999 + 1 = ?",
       "options": [
-        "৩.১৪",
-        "ত্বক",
-        "দোয়েল",
-        "ভারত"
+        "1000",
+        "999",
+        "1001",
+        "990"
       ],
-      "answer": "৩.১৪"
+      "answer": "1000",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 107,
-      "question": "০ কে কোনো সংখ্যায় ভাগ করলে কী হয়?",
+      "question": "5! (factorial) = ?",
       "options": [
-        "দ্রৌপদী মুর্মু",
-        "৫ বছর",
-        "০",
-        "সত্য"
+        "120",
+        "25",
+        "60",
+        "100"
       ],
-      "answer": "০"
+      "answer": "120",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 108,
-      "question": "কোনো সংখ্যাকে ০ দিয়ে ভাগ করলে কী হয়?",
+      "question": "2/3 + 1/3 = ?",
       "options": [
-        "অসংজ্ঞায়িত",
-        "২৫",
-        "৮",
-        "মেহেরপুর"
+        "1",
+        "2/3",
+        "1/3",
+        "2"
       ],
-      "answer": "অসংজ্ঞায়িত"
+      "answer": "1",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 109,
-      "question": "৯৯৯ + ১ = কত?",
+      "question": "Square root of 1000 is approximately?",
       "options": [
-        "১০০০",
-        "১০",
-        "শাপলা",
-        "গরু"
+        "31.62",
+        "33.33",
+        "30.00",
+        "35.50"
       ],
-      "answer": "১০০০"
+      "answer": "31.62",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 110,
-      "question": "৫! (ফ্যাক্টোরিয়াল) = কত?",
+      "question": "How many minutes in 1 hour?",
       "options": [
-        "ব্যাঙ",
-        "১২০",
-        "নারকেল গাছ",
-        "২৫"
+        "60",
+        "100",
+        "30",
+        "90"
       ],
-      "answer": "১২০"
+      "answer": "60",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 111,
-      "question": "২/৩ + ১/৩ = কত?",
+      "question": "How many seconds in 1 day?",
       "options": [
-        "১",
-        "ভিন্ট সার্ফ",
-        "কাজী নজরুল ইসলাম",
-        "মিথ্যা"
+        "86,400",
+        "84,600",
+        "64,800",
+        "96,400"
       ],
-      "answer": "১"
+      "answer": "86,400",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 112,
-      "question": "১০০০ এর বর্গমূল কত?",
+      "question": "1 kg = how many grams?",
       "options": [
-        "৫০৫০",
-        "সত্য",
-        "আনুমানিক ৩১.৬২",
-        "১০২৪ কেবি"
+        "1000 grams",
+        "100 grams",
+        "10,000 grams",
+        "500 grams"
       ],
-      "answer": "আনুমানিক ৩১.৬২"
+      "answer": "1000 grams",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 113,
-      "question": "১ ঘণ্টায় কত মিনিট?",
+      "question": "1 meter = how many centimeters?",
       "options": [
-        "ভারত",
-        "৬০",
-        "কিয়ার স্টারমার",
-        "৫"
+        "100 cm",
+        "1000 cm",
+        "10 cm",
+        "50 cm"
       ],
-      "answer": "৬০"
+      "answer": "100 cm",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 114,
-      "question": "১ দিনে কত সেকেন্ড?",
+      "question": "1 liter = how many milliliters?",
       "options": [
-        "আনুমানিক ১.৬ কিমি",
-        "ক্যাসপিয়ান সাগর",
-        "অভিজ্ঞতা",
-        "৮৬,৪০০"
+        "1000 ml",
+        "100 ml",
+        "500 ml",
+        "10,000 ml"
       ],
-      "answer": "৮৬,৪০০"
+      "answer": "1000 ml",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 115,
-      "question": "১ কেজি = কত গ্রাম?",
+      "question": "1 dozen = how many?",
       "options": [
-        "ভারত",
-        "১০০০ গ্রাম",
-        "সত্য",
-        "কাজী নজরুল ইসলাম"
+        "12",
+        "10",
+        "20",
+        "6"
       ],
-      "answer": "১০০০ গ্রাম"
+      "answer": "12",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 116,
-      "question": "১ মিটার = কত সেন্টিমিটার?",
+      "question": "1 shotok (decimal) = how many square feet?",
       "options": [
-        "১০০ সেমি",
-        "ভালোবাসা",
-        "অভিজ্ঞতা",
-        "১০২৪ এমবি"
+        "435.60 sq ft",
+        "400 sq ft",
+        "450 sq ft",
+        "500 sq ft"
       ],
-      "answer": "১০০ সেমি"
+      "answer": "435.60 sq ft",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 117,
-      "question": "১ লিটার = কত মিলিলিটার?",
+      "question": "1 kilometer = how many meters?",
       "options": [
-        "লন্ডন",
-        "১০০০ মি.লি.",
-        "এশিয়া",
-        "১০০ শতক"
+        "1000 meters",
+        "100 meters",
+        "10,000 meters",
+        "500 meters"
       ],
-      "answer": "১০০০ মি.লি."
+      "answer": "1000 meters",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 118,
-      "question": "১ ডজন = কতটি?",
+      "question": "1 mile = approximately how many kilometers?",
       "options": [
-        "ব্যাঙ",
-        "বিদ্রোহী কবি",
-        "১২",
-        "ডোনাল্ড ট্রাম্প"
+        "1.6 km",
+        "1.2 km",
+        "2.0 km",
+        "1.8 km"
       ],
-      "answer": "১২"
+      "answer": "1.6 km",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 119,
-      "question": "১ শতক = কত বর্গফুট?",
+      "question": "1 kilobyte = how many bytes?",
       "options": [
-        "৪৩৫.৬০ বর্গফুট",
-        "১০০ সেমি",
-        "জাতীয় সংসদ ভবন",
-        "কাজী নজরুল ইসলাম"
+        "1024 bytes",
+        "1000 bytes",
+        "512 bytes",
+        "2048 bytes"
       ],
-      "answer": "৪৩৫.৬০ বর্গফুট"
+      "answer": "1024 bytes",
+      "topic": "Technology",
+      "language": "English"
     },
     {
       "id": 120,
-      "question": "১ কিলোমিটার = কত মিটার?",
+      "question": "1 megabyte = how many kilobytes?",
       "options": [
-        "নীল আর্মস্ট্রং",
-        "১০০০ মিটার",
-        "উপন্যাস",
-        "শেখ হাসিনা"
+        "1024 KB",
+        "1000 KB",
+        "512 KB",
+        "2048 KB"
       ],
-      "answer": "১০০০ মিটার"
+      "answer": "1024 KB",
+      "topic": "Technology",
+      "language": "English"
     },
     {
       "id": 121,
-      "question": "১ মাইল = কত কিলোমিটার?",
+      "question": "1 gigabyte = how many megabytes?",
       "options": [
-        "১০০ সেমি",
-        "পদচিহ্ন",
-        "আনুমানিক ১.৬ কিমি",
-        "সময়"
+        "1024 MB",
+        "1000 MB",
+        "512 MB",
+        "2048 MB"
       ],
-      "answer": "আনুমানিক ১.৬ কিমি"
+      "answer": "1024 MB",
+      "topic": "Technology",
+      "language": "English"
     },
     {
       "id": 122,
-      "question": "১ কিলোবাইট = কত বাইট?",
+      "question": "1 terabyte = how many gigabytes?",
       "options": [
-        "ক্ষুধা",
-        "রয়েল বেঙ্গল টাইগার",
-        "১০২৪ বাইট",
-        "৩.১৪"
+        "1024 GB",
+        "1000 GB",
+        "512 GB",
+        "2048 GB"
       ],
-      "answer": "১০২৪ বাইট"
+      "answer": "1024 GB",
+      "topic": "Technology",
+      "language": "English"
     },
     {
       "id": 123,
-      "question": "১ মেগাবাইট = কত কিলোবাইট?",
+      "question": "1 hectare = approximately how many acres?",
       "options": [
-        "২৫",
-        "ডোনাল্ড ট্রাম্প",
-        "৩০০",
-        "১০২৪ কেবি"
+        "2.47 acres",
+        "2.00 acres",
+        "3.00 acres",
+        "1.50 acres"
       ],
-      "answer": "১০২৪ কেবি"
+      "answer": "2.47 acres",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 124,
-      "question": "১ গিগাবাইট = কত মেগাবাইট?",
+      "question": "1 acre = how many shotok (decimals)?",
       "options": [
-        "কলমের যাদুকর",
-        "রবীন্দ্রনাথ ঠাকুর",
-        "১০২৪ এমবি",
-        "আনুমানিক ৩১.৬২"
+        "100 shotok",
+        "50 shotok",
+        "150 shotok",
+        "200 shotok"
       ],
-      "answer": "১০২৪ এমবি"
+      "answer": "100 shotok",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 125,
-      "question": "১ টেরাবাইট = কত গিগাবাইট?",
+      "question": "Which weighs more: 1 kg of iron or 1 kg of cotton?",
       "options": [
-        "১০২৪ জিবি",
-        "নরেন্দ্র মোদি",
-        "২৫০০",
-        "জ্ঞান"
+        "Equal",
+        "Iron",
+        "Cotton",
+        "Depends on volume"
       ],
-      "answer": "১০২৪ জিবি"
+      "answer": "Equal",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 126,
-      "question": "১ হেক্টর = কত একর?",
+      "question": "Sum of even numbers from 1 to 50 = ?",
       "options": [
-        "৪৩৫.৬০ বর্গফুট",
-        "১৯৭১",
-        "আনুমানিক ২.৪৭ একর",
-        "৪"
+        "650",
+        "625",
+        "600",
+        "700"
       ],
-      "answer": "আনুমানিক ২.৪৭ একর"
+      "answer": "650",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 127,
-      "question": "১ একর = কত শতক?",
+      "question": "Sum of odd numbers from 1 to 50 = ?",
       "options": [
-        "৪",
-        "১০০ শতক",
-        "দ্রৌপদী মুর্মু",
-        "২৫"
+        "625",
+        "650",
+        "600",
+        "675"
       ],
-      "answer": "১০০ শতক"
+      "answer": "625",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 128,
-      "question": "১ কেজি লোহার ওজন আর ১ কেজি তুলার ওজন কোনটা বেশি?",
+      "question": "Sum of numbers from 1 to 100 = ?",
       "options": [
-        "নারকেল গাছ",
-        "কিং ফাহাদ আন্তর্জাতিক বিমানবন্দর, সৌদি আরব",
-        "ভ্লাদিমির পুতিন",
-        "সমান"
+        "5050",
+        "5000",
+        "5100",
+        "4950"
       ],
-      "answer": "সমান"
+      "answer": "5050",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 129,
-      "question": "১ থেকে ৫০ পর্যন্ত জোড় সংখ্যার যোগফল কত?",
+      "question": "Sum of even numbers from 1 to 100 = ?",
       "options": [
-        "৬৫০",
-        "টাকা",
-        "উপন্যাস",
-        "নয়াদিল্লি"
+        "2550",
+        "2500",
+        "2600",
+        "2450"
       ],
-      "answer": "৬৫০"
+      "answer": "2550",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 130,
-      "question": "১ থেকে ৫০ পর্যন্ত বিজোড় সংখ্যার যোগফল কত?",
+      "question": "Sum of odd numbers from 1 to 100 = ?",
       "options": [
-        "৬২৫",
-        "সম্মান",
-        "8ম",
-        "সত্য"
+        "2500",
+        "2550",
+        "2450",
+        "2600"
       ],
-      "answer": "৬২৫"
+      "answer": "2500",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 131,
-      "question": "১ থেকে ১০০ পর্যন্ত সংখ্যার যোগফল কত?",
+      "question": "How many prime numbers from 1 to 20?",
       "options": [
-        "প্রশান্ত মহাসাগর",
-        "8ম",
-        "৫০৫০",
-        "Deoxyribonucleic Acid"
+        "8",
+        "7",
+        "9",
+        "10"
       ],
-      "answer": "৫০৫০"
+      "answer": "8",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 132,
-      "question": "১ থেকে ১০০ পর্যন্ত জোড় সংখ্যার যোগফল কত?",
+      "question": "How many prime numbers from 1 to 50?",
       "options": [
-        "দয়া",
-        "২৫৫০",
-        "উপন্যাস",
-        "সময়"
+        "15",
+        "14",
+        "16",
+        "17"
       ],
-      "answer": "২৫৫০"
+      "answer": "15",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 133,
-      "question": "১ থেকে ১০০ পর্যন্ত বিজোড় সংখ্যার যোগফল কত?",
+      "question": "How many prime numbers from 1 to 100?",
       "options": [
-        "আনুমানিক ১.৬ কিমি",
-        "২৫০০",
-        "১০০০ মিটার",
-        "ভোল্ট"
+        "25",
+        "24",
+        "26",
+        "23"
       ],
-      "answer": "২৫০০"
+      "answer": "25",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 134,
-      "question": "১ থেকে ২০ পর্যন্ত মৌলিক সংখ্যা কয়টি?",
+      "question": "How many square numbers from 1 to 100?",
       "options": [
-        "এশিয়া",
-        "৮",
-        "তোয়ালে",
-        "সমান"
+        "10",
+        "9",
+        "11",
+        "12"
       ],
-      "answer": "৮"
+      "answer": "10",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 135,
-      "question": "১ থেকে ৫০ পর্যন্ত মৌলিক সংখ্যা কয়টি?",
+      "question": "How many cube numbers from 1 to 100?",
       "options": [
-        "২৫",
-        "১৫",
-        "১০২৪ কেবি",
-        "পাখি"
+        "4",
+        "3",
+        "5",
+        "6"
       ],
-      "answer": "১৫"
+      "answer": "4",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 136,
-      "question": "১ থেকে ১০০ পর্যন্ত মৌলিক সংখ্যা কয়টি?",
+      "question": "Which are the perfect squares from 1 to 100?",
       "options": [
-        "গোবি মরুভূমি",
-        "৪৩৫.৬০ বর্গফুট",
-        "২৫",
-        "নীরবতা"
+        "1,4,9,16,25,36,49,64,81,100",
+        "2,4,8,16,32,64",
+        "1,3,5,7,9",
+        "10,20,30,40,50"
       ],
-      "answer": "২৫"
+      "answer": "1,4,9,16,25,36,49,64,81,100",
+      "topic": "Math",
+      "language": "English"
     },
     {
       "id": 137,
-      "question": "১ থেকে ১০০ পর্যন্ত বর্গ সংখ্যা কয়টি?",
+      "question": "What breaks without making a sound?",
       "options": [
-        "১০",
-        "ডাকঘর",
-        "ঘোড়া",
-        "ত্বক"
+        "Silence",
+        "Glass",
+        "Promise",
+        "Heart"
       ],
-      "answer": "১০"
+      "answer": "Silence",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 138,
-      "question": "১ থেকে ১০০ পর্যন্ত ঘন সংখ্যা কয়টি?",
+      "question": "The more you take, the more you leave behind. What is it?",
       "options": [
-        "সত্য",
-        "৪",
-        "ঘোড়া",
-        "২৫"
+        "Footsteps",
+        "Money",
+        "Time",
+        "Memories"
       ],
-      "answer": "৪"
+      "answer": "Footsteps",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 139,
-      "question": "১ থেকে ১০০ পর্যন্ত পূর্ণবর্গ সংখ্যা কোনগুলো?",
+      "question": "What is always in front of you but can't be seen?",
       "options": [
-        "নারকেল গাছ",
-        "১,৪,৯,১৬,২৫,৩৬,৪৯,৬৪,৮১,১০০",
-        "ভিন্ট সার্ফ",
-        "ঢাকা"
+        "The future",
+        "Air",
+        "Your nose",
+        "Shadow"
       ],
-      "answer": "১,৪,৯,১৬,২৫,৩৬,৪৯,৬৪,৮১,১০০"
+      "answer": "The future",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 140,
-      "question": "কোন জিনিস ভাঙলে শব্দ হয় না?",
+      "question": "What increases the more you share it?",
       "options": [
-        "নিউক্লিয়ার ফিউশন",
-        "কলমের যাদুকর",
-        "নীরবতা",
-        "হ্যামলেট"
+        "Knowledge",
+        "Money",
+        "Food",
+        "Gold"
       ],
-      "answer": "নীরবতা"
+      "answer": "Knowledge",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 141,
-      "question": "কোন জিনিস যত বেশি নাও, তত বেশি রেখে যাও?",
+      "question": "What always comes but never arrives?",
       "options": [
-        "পদচিহ্ন",
-        "সত্য",
-        "১০২৪ কেবি",
-        "৯ মাস"
+        "Tomorrow",
+        "Train",
+        "Rain",
+        "Guest"
       ],
-      "answer": "পদচিহ্ন"
+      "answer": "Tomorrow",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 142,
-      "question": "কোন জিনিস সবসময় সামনে থাকে কিন্তু দেখা যায় না?",
+      "question": "What always runs but never stops?",
       "options": [
-        "শাপলা",
-        "অভিজ্ঞতা",
-        "ভবিষ্যৎ",
-        "মেঘনাদবধ কাব্য"
+        "Time",
+        "River",
+        "Wind",
+        "Horse"
       ],
-      "answer": "ভবিষ্যৎ"
+      "answer": "Time",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 143,
-      "question": "কোন জিনিস যত ভাগ করো তত বাড়ে?",
+      "question": "What gets wetter the more it dries?",
       "options": [
-        "১০২৪ জিবি",
-        "০",
-        "বঙ্গবন্ধু-১",
-        "জ্ঞান"
+        "Towel",
+        "Sponge",
+        "Soap",
+        "Umbrella"
       ],
-      "answer": "জ্ঞান"
+      "answer": "Towel",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 144,
-      "question": "কোন জিনিস সবসময় আসে কিন্তু কখনো পৌঁছায় না?",
+      "question": "What grows the more you eat?",
       "options": [
-        "নরেন্দ্র মোদি",
-        "দয়া",
-        "আগামীকাল",
-        "আনুমানিক ৩১.৬২"
+        "Hunger",
+        "Weight",
+        "Height",
+        "Appetite for sweets"
       ],
-      "answer": "আগামীকাল"
+      "answer": "Hunger",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 145,
-      "question": "কোন জিনিস সবসময় চলে কিন্তু কখনো থামে না?",
+      "question": "What doesn't decrease when you give it away?",
       "options": [
-        "সময়",
-        "আনন্দ",
-        "সুফিয়া কামাল",
-        "৪"
+        "Love",
+        "Money",
+        "Food",
+        "Water"
       ],
-      "answer": "সময়"
+      "answer": "Love",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 146,
-      "question": "কোন জিনিস যত শুকায় তত ভিজে যায়?",
+      "question": "What gets revealed the more you hide it?",
       "options": [
-        "সময়",
-        "অসংজ্ঞায়িত",
-        "শি জিনপিং",
-        "তোয়ালে"
+        "Truth",
+        "Treasure",
+        "Secret",
+        "Face"
       ],
-      "answer": "তোয়ালে"
+      "answer": "Truth",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 147,
-      "question": "কোন জিনিস যত খাও তত বাড়ে?",
+      "question": "What increases the more you spend it?",
       "options": [
-        "৬২৫",
-        "ক্ষুধা",
-        "১০০ শতক",
-        "বৃহস্পতি"
+        "Experience",
+        "Money",
+        "Fuel",
+        "Energy"
       ],
-      "answer": "ক্ষুধা"
+      "answer": "Experience",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 148,
-      "question": "কোন জিনিস যত দাও তত কমে না?",
+      "question": "What brings more joy the more you share it?",
       "options": [
-        "ভালোবাসা",
-        "আনন্দ",
-        "চিতা",
-        "আলজেরিয়া"
+        "Laughter",
+        "Cake",
+        "Toys",
+        "Books"
       ],
-      "answer": "ভালোবাসা"
+      "answer": "Laughter",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 149,
-      "question": "কোন জিনিস যত লুকাও তত প্রকাশ পায়?",
+      "question": "What comes back the more you give it?",
       "options": [
-        "লোভ",
-        "সত্য",
-        "গরু",
-        "৫"
+        "Respect",
+        "Boomerang",
+        "Echo",
+        "Ball"
       ],
-      "answer": "সত্য"
+      "answer": "Respect",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 150,
-      "question": "কোন জিনিস যত খরচ করো তত বাড়ে?",
+      "question": "What never runs out no matter how much you take?",
       "options": [
-        "আগামীকাল",
-        "অভিজ্ঞতা",
-        "ভলগা নদী",
-        "শুক্র"
+        "Knowledge",
+        "Water",
+        "Air",
+        "Sand"
       ],
-      "answer": "অভিজ্ঞতা"
+      "answer": "Knowledge",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 151,
-      "question": "কোন জিনিস যত ভাগ করো তত আনন্দ হয়?",
+      "question": "What do you save the more you spend?",
       "options": [
-        "১,৪,৯,১৬,২৫,৩৬,৪৯,৬৪,৮১,১০০",
-        "হাসি",
-        "আন্তোনিও গুতেরেস",
-        "গরু"
+        "Time",
+        "Money",
+        "Effort",
+        "Paper"
       ],
-      "answer": "হাসি"
+      "answer": "Time",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 152,
-      "question": "কোন জিনিস যত দাও তত ফিরে আসে?",
+      "question": "What makes you hungrier the more you eat it?",
       "options": [
-        "১০০ শতক",
-        "প্রশান্ত মহাসাগর",
-        "সম্মান",
-        "বিদ্রোহী"
+        "Greed",
+        "Chips",
+        "Candy",
+        "Fruits"
       ],
-      "answer": "সম্মান"
+      "answer": "Greed",
+      "topic": "Riddle",
+      "language": "English"
     },
     {
       "id": 153,
-      "question": "কোন জিনিস যত নাও তত কমে না?",
+      "question": "Which fruit is said to always smile (Bengali pun)?",
       "options": [
-        "জ্ঞান",
-        "জে. কে. রাউলিং",
-        "উপন্যাস",
-        "মেঘনাদবধ কাব্য"
+        "Jackfruit (kanthal hashi)",
+        "Banana",
+        "Mango",
+        "Orange"
       ],
-      "answer": "জ্ঞান"
+      "answer": "Jackfruit (kanthal hashi)",
+      "topic": "Fun",
+      "language": "English"
     },
     {
       "id": 154,
-      "question": "কোন জিনিস যত খরচ করো তত সঞ্চয় হয়?",
+      "question": "Which bird can mimic human speech?",
       "options": [
-        "শেখ মুজিবুর রহমান",
-        "সময়",
-        "১৯৩",
-        "ভারত"
+        "Parrot",
+        "Crow",
+        "Sparrow",
+        "Pigeon"
       ],
-      "answer": "সময়"
+      "answer": "Parrot",
+      "topic": "Fun",
+      "language": "English"
     },
     {
       "id": 155,
-      "question": "কোন জিনিস যত খাও তত ক্ষুধা বাড়ে?",
+      "question": "Which animal is famous for sleeping through winter?",
       "options": [
-        "গরু",
-        "নারকেল গাছ",
-        "১৯৩",
-        "লোভ"
+        "Bear",
+        "Lion",
+        "Elephant",
+        "Tiger"
       ],
-      "answer": "লোভ"
+      "answer": "Bear",
+      "topic": "Fun",
+      "language": "English"
     },
     {
       "id": 156,
-      "question": "কোন ফল সবসময় হাসে?",
+      "question": "Which animal is known for jumping?",
       "options": [
-        "ভ্যাটিকান সিটি",
-        "গানের মাছ",
-        "আলজেরিয়া",
-        "কাঁঠাল (কাঁঠাল হাসি)"
+        "Frog",
+        "Snake",
+        "Fish",
+        "Snail"
       ],
-      "answer": "কাঁঠাল (কাঁঠাল হাসি)"
+      "answer": "Frog",
+      "topic": "Fun",
+      "language": "English"
     },
     {
       "id": 157,
-      "question": "কোন মাছ সবসময় গান গায়?",
+      "question": "Which animal spends most of its day grazing?",
       "options": [
-        "সমান",
-        "১",
-        "গানের মাছ",
-        "মার্টিন কুপার"
+        "Cow",
+        "Cat",
+        "Dog",
+        "Eagle"
       ],
-      "answer": "গানের মাছ"
+      "answer": "Cow",
+      "topic": "Fun",
+      "language": "English"
     },
     {
       "id": 158,
-      "question": "কোন প্রাণী সবসময় দৌড়ায়?",
+      "question": "Which of these animals is known for its laughter-like call?",
       "options": [
-        "১০০ সেমি",
-        "আনন্দ",
-        "ঘোড়া",
-        "লোভ"
+        "Hyena",
+        "Monkey",
+        "Parrot",
+        "Owl"
       ],
-      "answer": "ঘোড়া"
+      "answer": "Hyena",
+      "topic": "Fun",
+      "language": "English"
     },
     {
       "id": 159,
-      "question": "কোন পাখি সবসময় কথা বলে?",
+      "question": "Which tree is famously tall and straight (coconut riddle)?",
       "options": [
-        "৬৫০",
-        "আনন্দ",
-        "টিয়া",
-        "নারকেল গাছ"
+        "Coconut tree",
+        "Banyan tree",
+        "Mango tree",
+        "Neem tree"
       ],
-      "answer": "টিয়া"
+      "answer": "Coconut tree",
+      "topic": "Fun",
+      "language": "English"
     },
     {
       "id": 160,
-      "question": "কোন গাছ সবসময় দাঁড়িয়ে থাকে?",
+      "question": "Which is the largest oil-producing country in the world currently?",
       "options": [
-        "লোভ",
-        "নারকেল গাছ",
-        "নীল আর্মস্ট্রং",
-        "নন্দিত নরকে"
+        "USA",
+        "Saudi Arabia",
+        "Russia",
+        "Iran"
       ],
-      "answer": "নারকেল গাছ"
+      "answer": "USA",
+      "topic": "Current Affairs",
+      "language": "English"
     },
     {
       "id": 161,
-      "question": "কোন প্রাণী সবসময় ঘুমায়?",
+      "question": "What is Bangladesh's rank by population in the world?",
       "options": [
-        "১০২৪ জিবি",
-        "ভাল্লুক",
-        "বানর",
-        "৮"
+        "8th",
+        "7th",
+        "9th",
+        "10th"
       ],
-      "answer": "ভাল্লুক"
+      "answer": "8th",
+      "topic": "Bangladesh",
+      "language": "English"
     },
     {
       "id": 162,
-      "question": "কোন প্রাণী সবসময় খায়?",
+      "question": "In how many countries will the 2026 FIFA World Cup be held?",
       "options": [
-        "১০০০",
-        "গরু",
-        "আনুমানিক ১.৬ কিমি",
-        "ক্ষুধা"
+        "3",
+        "1",
+        "2",
+        "4"
       ],
-      "answer": "গরু"
+      "answer": "3",
+      "topic": "Sports",
+      "language": "English"
     },
     {
       "id": 163,
-      "question": "কোন প্রাণী সবসময় লাফায়?",
+      "question": "Which is the top arms-exporting country in the world?",
       "options": [
-        "টিয়া",
-        "১৪৪",
-        "গোবি মরুভূমি",
-        "ব্যাঙ"
+        "USA",
+        "Russia",
+        "China",
+        "France"
       ],
-      "answer": "ব্যাঙ"
-    },
-    {
-      "id": 164,
-      "question": "কোন প্রাণী সবসময় গান গায়?",
-      "options": [
-        "১২০",
-        "সুফিয়া কামাল",
-        "নীল তিমি",
-        "পাখি"
-      ],
-      "answer": "পাখি"
-    },
-    {
-      "id": 165,
-      "question": "কোন প্রাণী সবসময় হাসে?",
-      "options": [
-        "অভিজ্ঞতা",
-        "চিতা",
-        "দোয়েল",
-        "বানর"
-      ],
-      "answer": "বানর"
-    },
-    {
-      "id": 166,
-      "question": "বর্তমানে বিশ্বের সবচেয়ে বড় তেল উৎপাদনকারী দেশ কোনটি?",
-      "options": [
-        "৫",
-        "সুফিয়া কামাল",
-        "যুক্তরাষ্ট্র",
-        "দয়া"
-      ],
-      "answer": "যুক্তরাষ্ট্র"
-    },
-    {
-      "id": 167,
-      "question": "জনসংখ্যার দিক থেকে বাংলাদেশের অবস্থান কততম?",
-      "options": [
-        "8ম",
-        "ঘোড়া",
-        "সত্য",
-        "গরু"
-      ],
-      "answer": "8ম"
-    },
-    {
-      "id": 168,
-      "question": "2026 সালের ফিফা বিশ্বকাপ ফুটবল কয়টি দেশে অনুষ্ঠিত হবে?",
-      "options": [
-        "১০০০ গ্রাম",
-        "কাজী নজরুল ইসলাম",
-        "3টি",
-        "৫"
-      ],
-      "answer": "3টি"
-    },
-    {
-      "id": 169,
-      "question": "বিশ্বের শ্রেষ্ঠ অস্ত্র রপ্তানি কারক দেশ কোনটি ?",
-      "options": [
-        "যুক্তরাষ্ট্র",
-        "দেবদাস",
-        "স্পুটনিক-১",
-        "স্ট্রাসবুর্গ"
-      ],
-      "answer": "যুক্তরাষ্ট্র"
+      "answer": "USA",
+      "topic": "Current Affairs",
+      "language": "English"
     }
   ],
   "weeklyExam": [
@@ -1866,58 +2126,58 @@
       "questions": [
         {
           "id": "w1q1",
-          "question": "মানবদেহে সবচেয়ে বড় অঙ্গ কোনটি?",
+          "question": "Which is the largest organ in the human body?",
           "options": [
-            "লিভার",
-            "হৃদয়",
-            "ফুসফুস",
-            "ত্বক"
+            "Liver",
+            "Heart",
+            "Lungs",
+            "Skin"
           ],
-          "answer": "ত্বক"
+          "answer": "Skin"
         },
         {
           "id": "w1q2",
-          "question": "ব্রহ্মাণ্ডের সবচেয়ে উজ্জ্বল গ্রহ কোনটি?",
+          "question": "Which is the brightest planet in the sky?",
           "options": [
-            "বুধ",
-            "শুক্র",
-            "মঙ্গল",
-            "বৃহস্পতি"
+            "Mercury",
+            "Venus",
+            "Mars",
+            "Jupiter"
           ],
-          "answer": "শুক্র"
+          "answer": "Venus"
         },
         {
           "id": "w1q3",
-          "question": "বাংলাদেশের রাজধানী কোন জেলা?",
+          "question": "Which district is the capital of Bangladesh?",
           "options": [
-            "চট্টগ্রাম",
-            "ঢাকা",
-            "রাজশাহী",
-            "সিলেট"
+            "Chattogram",
+            "Dhaka",
+            "Rajshahi",
+            "Sylhet"
           ],
-          "answer": "ঢাকা"
+          "answer": "Dhaka"
         },
         {
           "id": "w1q4",
-          "question": "পৃথিবীর সর্বোচ্চ পর্বতশৃঙ্গ কোনটি?",
+          "question": "Which is the highest mountain peak on Earth?",
           "options": [
-            "কাঞ্চনজঙ্ঘা",
-            "এভারেস্ট",
-            "কিলিমাঞ্জারো",
-            "অ্যান্টারকটিকা"
+            "Kanchenjunga",
+            "Everest",
+            "Kilimanjaro",
+            "K2"
           ],
-          "answer": "এভারেস্ট"
+          "answer": "Everest"
         },
         {
           "id": "w1q5",
-          "question": "সরকারি ছুটির সবচেয়ে বড় দিন কোনটি (বাংলাদেশে)?",
+          "question": "Which is the biggest public holiday in Bangladesh?",
           "options": [
-            "জন্মদিন",
-            "স্বাধীনতা দিবস",
-            "বিজয় দিবস",
-            "নববর্ষ"
+            "Birthday",
+            "Independence Day",
+            "Victory Day",
+            "New Year"
           ],
-          "answer": "বিজয় দিবস"
+          "answer": "Victory Day"
         }
       ]
     }
@@ -1934,11 +2194,186 @@
       "email": "",
       "password": "admin123",
       "stars": 2
+    },
+    {
+      "username": "SKT",
+      "email": "sskarmakar80@gmail.com",
+      "password": "123456",
+      "stars": 0
     }
   ],
   "visitors": {
-    "total": 3,
-    "today": 3,
-    "lastDate": "2025-11-17"
-  }
+    "total": 10,
+    "today": 7,
+    "lastDate": "2026-07-09"
+  },
+  "games": [
+    {
+      "id": "g1783605014008pj3d",
+      "status": "pending",
+      "createdAt": "2026-07-09T13:50:14.009Z",
+      "settings": {
+        "questionCount": 10,
+        "timePerQuestion": 30
+      },
+      "challenger": {
+        "username": "SKT",
+        "questions": [],
+        "answers": null,
+        "score": 0,
+        "correct": 0,
+        "finished": false
+      },
+      "opponent": {
+        "username": "01877769667",
+        "questions": [
+          {
+            "id": "b152_bz0hlp",
+            "question": "What makes you hungrier the more you eat it?",
+            "options": [
+              "Greed",
+              "Fruits",
+              "Candy",
+              "Chips"
+            ],
+            "answer": "Greed",
+            "topic": "Riddle",
+            "language": "English",
+            "source": "bank"
+          },
+          {
+            "id": "b95_t8jh8h",
+            "question": "Which is Rabindranath Tagore's famous play?",
+            "options": [
+              "Both of these",
+              "None of these",
+              "Raktakarabi",
+              "Dak Ghar"
+            ],
+            "answer": "Both of these",
+            "topic": "Literature",
+            "language": "English",
+            "source": "bank"
+          },
+          {
+            "id": "b64_8200lv",
+            "question": "What was the name of the first artificial satellite?",
+            "options": [
+              "Apollo-1",
+              "Vanguard-1",
+              "Sputnik-1",
+              "Explorer-1"
+            ],
+            "answer": "Sputnik-1",
+            "topic": "Science",
+            "language": "English",
+            "source": "bank"
+          },
+          {
+            "id": "b112_5gdjw0",
+            "question": "1 kg = how many grams?",
+            "options": [
+              "10,000 grams",
+              "1000 grams",
+              "500 grams",
+              "100 grams"
+            ],
+            "answer": "1000 grams",
+            "topic": "Math",
+            "language": "English",
+            "source": "bank"
+          },
+          {
+            "id": "b63_e67b5i",
+            "question": "Who is known as the father of the Internet?",
+            "options": [
+              "Bill Gates",
+              "Vint Cerf",
+              "Steve Jobs",
+              "Tim Berners-Lee"
+            ],
+            "answer": "Vint Cerf",
+            "topic": "Technology",
+            "language": "English",
+            "source": "bank"
+          },
+          {
+            "id": "b57_fpb41w",
+            "question": "Who is the current President of Bangladesh (as of the question bank)?",
+            "options": [
+              "Abdul Hamid",
+              "Iajuddin Ahmed",
+              "Mohammed Shahabuddin",
+              "Zillur Rahman"
+            ],
+            "answer": "Mohammed Shahabuddin",
+            "topic": "Current Affairs",
+            "language": "English",
+            "source": "bank"
+          },
+          {
+            "id": "b65_qds488",
+            "question": "Which is the largest organ of the human body?",
+            "options": [
+              "Skin",
+              "Lungs",
+              "Brain",
+              "Liver"
+            ],
+            "answer": "Skin",
+            "topic": "Science",
+            "language": "English",
+            "source": "bank"
+          },
+          {
+            "id": "b139_bycyck",
+            "question": "What is always in front of you but can't be seen?",
+            "options": [
+              "Shadow",
+              "Your nose",
+              "Air",
+              "The future"
+            ],
+            "answer": "The future",
+            "topic": "Riddle",
+            "language": "English",
+            "source": "bank"
+          },
+          {
+            "id": "b144_53fop3",
+            "question": "What grows the more you eat?",
+            "options": [
+              "Height",
+              "Appetite for sweets",
+              "Hunger",
+              "Weight"
+            ],
+            "answer": "Hunger",
+            "topic": "Riddle",
+            "language": "English",
+            "source": "bank"
+          },
+          {
+            "id": "b150_vxge2f",
+            "question": "What never runs out no matter how much you take?",
+            "options": [
+              "Knowledge",
+              "Sand",
+              "Water",
+              "Air"
+            ],
+            "answer": "Knowledge",
+            "topic": "Riddle",
+            "language": "English",
+            "source": "bank"
+          }
+        ],
+        "answers": null,
+        "score": 0,
+        "correct": 0,
+        "finished": false
+      }
+    }
+  ],
+  "leaderboard": []
 }
